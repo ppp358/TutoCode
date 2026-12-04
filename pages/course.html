@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A focused learning overview for one coding course.">
+    <meta property="og:title" content="Course | Tutocode">
+    <meta property="og:description" content="A focused learning overview for one coding course.">
+    <meta property="og:type" content="website">
+    <title>Course | Tutocode</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/lesson.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#course-detail-main">Skip to main content</a>
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="tutorials.html" class="active" aria-current="page">Tutorials</a></li>
+                <li><a href="playground.html">Playground</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+
+            <a href="tutorials.html" class="nav-button">All tutorials <span>→</span></a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="course-detail-main" class="course-detail-page">
+        <div class="container">
+            <a class="back-link" href="../index.html#courses">← Back to courses</a>
+
+            <section class="course-detail-hero" aria-labelledby="course-detail-title">
+                <div class="course-detail-heading">
+                    <div class="course-detail-icon" id="courseDetailIcon" aria-hidden="true">&lt;/&gt;</div>
+                    <div>
+                        <p class="course-detail-level" id="courseDetailLevel">Beginner</p>
+                        <h1 id="courseDetailTitle">Course</h1>
+                    </div>
+                </div>
+                <p class="course-detail-intro" id="courseDetailIntro"></p>
+                <div class="course-detail-actions">
+                    <a class="btn-primary" id="courseSourceLink" href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">
+                        Open W3Schools course <span>↗</span>
+                    </a>
+                    <a class="btn-secondary" href="tutorials.html">View Tutocode roadmap</a>
+                </div>
+            </section>
+
+            <section class="course-detail-grid" aria-label="Course overview">
+                <article class="course-detail-panel">
+                    <span class="course-detail-label">WHAT YOU WILL LEARN</span>
+                    <ul class="course-detail-list" id="courseTopics"></ul>
+                </article>
+
+                <article class="course-detail-panel">
+                    <span class="course-detail-label">QUICK START</span>
+                    <p id="courseQuickStart"></p>
+                    <pre class="course-detail-code" id="courseExample" hidden><code></code></pre>
+                </article>
+            </section>
+
+            <section class="course-detail-practice">
+                <span class="course-detail-label">PRACTICE PROJECT</span>
+                <h2 id="coursePracticeTitle">Build something small</h2>
+                <p id="coursePractice"></p>
+            </section>
+
+            <aside class="course-source-note">
+                <span>Source reference</span>
+                <p id="courseSourceNote">Course guidance is organized with reference to W3Schools learning material.</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> Tutocode.</p>
+            <p>Learn, practice, build.</p>
+        </div>
+    </footer>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/course-detail.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

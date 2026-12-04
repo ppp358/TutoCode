@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Understand HTML tags, elements, and attributes with clear examples and a quick-reference table.">
+    <meta property="og:title" content="Elements, Tags, and Attributes | Tutocode">
+    <meta property="og:description" content="Understand HTML tags, elements, and attributes with clear examples and a quick-reference table.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Elements, Tags, and Attributes | Tutocode</title>
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    
+<link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/lesson.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+            <a class="back-link" href="../tutorials.html#module-1">← Back to HTML lessons</a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">HTML FOUNDATIONS · LESSON 02</p>
+        <h1 id="lesson-title">Elements, tags, and attributes</h1>
+
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>HTML uses tags, elements, and attributes to describe what content a page contains and how that content is identified. They work together to give the browser a clear structure to display.</p>
+
+            <h2>1. Tags mark up content</h2>
+            <p>Tags are written inside angle brackets. An opening tag starts an element, and a closing tag (when needed) marks its end. The closing tag includes a slash.</p>
+            <pre class="lesson-code-block"><code>&lt;p&gt;Hello, World!&lt;/p&gt;</code></pre>
+            <p>In this example, <code>&lt;p&gt;</code> is the opening tag and <code>&lt;/p&gt;</code> is the closing tag. They tell the browser that the text is a paragraph.</p>
+
+            <h2>2. Elements are the complete parts</h2>
+            <p>An element is the complete unit: its opening tag, its content, and its closing tag. For example, the whole <code>&lt;p&gt;Hello, World!&lt;/p&gt;</code> is a paragraph element.</p>
+
+            <h2>3. Attributes add information</h2>
+            <p>Attributes provide extra information about an element. They go inside the opening tag and are usually written as a name and a value in quotation marks.</p>
+            <pre class="lesson-code-block"><code>&lt;img src="photo.jpg" alt="A mountain view"&gt;</code></pre>
+            <p>Here, <code>src</code> gives the image file's location. <code>alt</code> provides a text alternative describing the image.</p>
+
+            <h2>HTML terms at a glance</h2>
+            <div class="lesson-table-wrapper">
+                <table class="lesson-reference-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Term</th>
+                            <th scope="col">Meaning</th>
+                            <th scope="col">Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Opening tag</th>
+                            <td>Starts an element.</td>
+                            <td><code>&lt;p&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Closing tag</th>
+                            <td>Ends an element that has a closing tag.</td>
+                            <td><code>&lt;/p&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Content</th>
+                            <td>The information between an element's tags.</td>
+                            <td>Hello!</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Element</th>
+                            <td>The tags and content together.</td>
+                            <td><code>&lt;p&gt;Hello!&lt;/p&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Attribute</th>
+                            <td>Extra information on an opening tag.</td>
+                            <td><code>class="intro"</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Attribute name</th>
+                            <td>Identifies the kind of information.</td>
+                            <td><code>class</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Attribute value</th>
+                            <td>Sets the information for the attribute.</td>
+                            <td><code>"intro"</code></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Angle brackets</th>
+                            <td>Surround a tag's name.</td>
+                            <td><code>&lt; &gt;</code></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>One important exception: void elements</h2>
+            <p class="lesson-reminder">Some elements do not wrap content and have no closing tag. These are called <strong>void elements</strong>. For example, <code>&lt;img&gt;</code> adds an image and <code>&lt;br&gt;</code> creates a line break.</p>
+
+            <h2>Remember</h2>
+            <p>Tags mark up content, an element is the complete building block, and attributes add details to an element's opening tag.</p>
+        </article>
+
+        <aside class="google-test-ad" aria-label="Advertisement">
+            <span class="google-test-ad-label">Advertisement</span>
+            <div class="google-test-ad-slot" id="elements-tags-test-ad" data-google-test-ad></div>
+        </aside>
+    </main>
+
+    <script src="../../js/google-test-ads.js"></script>
+    <script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+
+</html>

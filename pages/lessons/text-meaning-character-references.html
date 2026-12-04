@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Learn semantic HTML text elements and use character references to display special characters.">
+    <meta property="og:title" content="Text Meaning and Character References | Tutocode">
+    <meta property="og:description" content="Learn semantic HTML text elements and use character references to display special characters.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Text Meaning and Character References | Tutocode</title>
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    
+<link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/lesson.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+            <a class="back-link" href="../tutorials.html#module-1">← Back to HTML lessons</a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">HTML FOUNDATIONS · LESSON 06</p>
+        <h1 id="lesson-title">Text meaning and character references</h1>
+
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>HTML elements can explain the meaning of text, not just how it looks. Character references let you show characters such as <code>&lt;</code> and <code>&amp;</code> without the browser treating them as markup.</p>
+
+            <h2>Choose text elements by meaning</h2>
+            <ul>
+                <li><code>&lt;strong&gt;</code> marks important text. Browsers usually display it in bold.</li>
+                <li><code>&lt;em&gt;</code> adds emphasis that can change the meaning of a sentence. Browsers usually display it in italics.</li>
+                <li><code>&lt;mark&gt;</code> highlights text relevant to the current context.</li>
+                <li><code>&lt;code&gt;</code> identifies a short piece of computer code.</li>
+                <li><code>&lt;blockquote&gt;</code> marks a longer quotation, while <code>&lt;q&gt;</code> marks a short, inline quotation.</li>
+            </ul>
+            <p>Use these elements for their meaning, not only for their default appearance. CSS can change how they look without changing their semantics.</p>
+
+            <h2>Display special characters</h2>
+            <p>A character reference starts with an ampersand and ends with a semicolon. Use one when a character might be mistaken for HTML markup or when you want to enter a named character.</p>
+            <div class="lesson-table-wrapper">
+                <table class="lesson-reference-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Reference</th>
+                            <th scope="col">Displays</th>
+                            <th scope="col">Common use</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><code>&amp;lt;</code></th>
+                            <td><code>&lt;</code></td>
+                            <td>Show a less-than sign.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>&amp;gt;</code></th>
+                            <td><code>&gt;</code></td>
+                            <td>Show a greater-than sign.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>&amp;amp;</code></th>
+                            <td><code>&amp;</code></td>
+                            <td>Show an ampersand.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>&amp;quot;</code></th>
+                            <td><code>&quot;</code></td>
+                            <td>Show a quotation mark.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>&amp;copy;</code></th>
+                            <td><code>&copy;</code></td>
+                            <td>Show a copyright symbol.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><code>&amp;nbsp;</code></th>
+                            <td>Non-breaking space</td>
+                            <td>Keep adjacent words on the same line.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>Example</h2>
+            <pre class="lesson-code-block"><code>&lt;p&gt;This is &lt;strong&gt;important&lt;/strong&gt; text.&lt;/p&gt;
+
+&lt;p&gt;This word is &lt;em&gt;emphasized&lt;/em&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;mark&gt;Remember this!&lt;/mark&gt;&lt;/p&gt;
+
+&lt;p&gt;HTML uses the &lt;code&gt;&amp;lt;p&amp;gt;&lt;/code&gt; tag for paragraphs.&lt;/p&gt;
+
+&lt;blockquote&gt;
+    &lt;p&gt;Learning something new takes practice.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;HTML stands for &lt;q&gt;HyperText Markup Language&lt;/q&gt;.&lt;/p&gt;
+
+&lt;p&gt;Copyright &amp;copy; 2026&lt;/p&gt;</code></pre>
+            <p>In the code example, <code>&amp;lt;</code> and <code>&amp;gt;</code> display the angle brackets in <code>&lt;p&gt;</code> as text instead of starting an HTML element.</p>
+
+            <h2>Remember</h2>
+            <p>Use text elements to communicate meaning and character references to display special characters. Choose semantic HTML first, then use CSS to control its appearance.</p>
+        </article>
+
+        <aside class="google-test-ad" aria-label="Advertisement">
+            <span class="google-test-ad-label">Advertisement</span>
+            <div class="google-test-ad-slot" id="text-meaning-test-ad" data-google-test-ad></div>
+        </aside>
+    </main>
+
+    <script src="../../js/google-test-ads.js"></script>
+    <script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+
+</html>

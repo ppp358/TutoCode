@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tutocode | Learn to Code</title>
+
+    <meta name="description" content="Learn core web development and explore curated guides for Python, SQL, Git, React, security, and more.">
+    <meta property="og:title" content="Tutocode | Learn to Code">
+    <meta property="og:description" content="Learn core web development and explore curated guides for Python, SQL, Git, React, security, and more.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    
+<!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- NAVBAR -->
+    <header class="header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+
+                <li><a href="pages/tutorials.html">Tutorials</a></li>
+
+                <li><a href="pages/playground.html">Playground</a></li>
+
+                <li><a href="pages/about.html">About</a></li>
+
+            </ul>
+
+            <a href="pages/tutorials.html" class="nav-button">
+                Start Learning <span>→</span>
+            </a>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main id="main-content">
+
+        <!-- HERO SECTION -->
+        <section class="hero container">
+
+            <canvas class="hero-particles" aria-hidden="true"></canvas>
+
+            <div class="hero-content">
+
+                <div class="hero-tag">
+                    <span class="tag-dot"></span>
+                    Learn. Practice. Build.
+                </div>
+
+                <h1>
+                    Your ideas deserve
+                    <span>to come alive.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Start with the essentials, build real skills, and see every result as you learn.
+                    Tutocode makes the web feel clear and within reach.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="pages/tutorials.html" class="btn-primary">
+                        Explore Tutorials <span>→</span>
+                    </a>
+
+                    <a href="#courses" class="btn-secondary">
+                        Discover Courses
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span>✓</span> Beginner friendly
+                    <span>✓</span> Learn at your own pace
+                </div>
+
+            </div>
+
+
+            <!-- HERO CODE CARD -->
+            <div class="hero-visual">
+
+                <div class="code-window">
+
+                    <div class="window-header">
+
+                        <div class="window-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <span class="window-title">hello-world.js</span>
+
+                    </div>
+
+
+                    <div class="code-content">
+
+                        <div class="code-line">
+                            <span class="line-number">01</span>
+                            <span class="code-text">
+                                <span class="code-purple">const</span>
+                                <span class="code-blue">message</span>
+                                = <span class="code-yellow">"Hello, World!"</span>;
+                            </span>
+                        </div>
+
+                        <div class="code-line">
+                            <span class="line-number">02</span>
+                            <span class="code-text"></span>
+                        </div>
+
+                        <div class="code-line">
+                            <span class="line-number">03</span>
+                            <span class="code-text">
+                                <span class="code-purple">function</span>
+                                <span class="code-blue">greet</span>() {
+                            </span>
+                        </div>
+
+                        <div class="code-line indent">
+                            <span class="line-number">04</span>
+                            <span class="code-text">
+                                console.log(message);
+                            </span>
+                        </div>
+
+                        <div class="code-line">
+                            <span class="line-number">05</span>
+                            <span class="code-text">}</span>
+                        </div>
+
+                        <div class="code-line">
+                            <span class="line-number">06</span>
+                            <span class="code-text"></span>
+                        </div>
+
+                        <div class="code-line">
+                            <span class="line-number">07</span>
+                            <span class="code-text">
+                                <span class="code-blue">greet</span>();
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="code-output">
+
+                        <span class="output-label">OUTPUT</span>
+
+                        <p>
+                            <span class="output-symbol">›</span>
+                            Hello, World!
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="floating-card">
+                    <span class="floating-icon">✦</span>
+                    <div>
+                        <strong>Keep Learning</strong>
+                        <small>Build something amazing.</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section container">
+
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input type="text" id="courseSearch" aria-label="Search courses" placeholder="What do you want to learn?">
+
+                <span class="search-shortcut">Search courses</span>
+
+            </div>
+
+            <p class="search-status" id="searchStatus" aria-live="polite">Showing all courses.</p>
+
+        </section>
+
+        <section class="container learning-stats" aria-label="Learning platform overview">
+            <div class="stat-item">
+                <strong>12</strong>
+                <span>learning topics</span>
+            </div>
+            <div class="stat-item">
+                <strong>36</strong>
+                <span>HTML lessons</span>
+            </div>
+            <div class="stat-item">
+                <strong>41</strong>
+                <span>CSS + JavaScript units</span>
+            </div>
+            <div class="stat-item">
+                <strong>1</strong>
+                <span>playground</span>
+            </div>
+        </section>
+
+
+        <!-- COURSES SECTION -->
+        <section class="courses section-padding" id="courses">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">LEARNING LIBRARY</span>
+                        <h2>Start learning</h2>
+                        <p>Start with web foundations, then explore curated guides for other coding skills.</p>
+                    </div>
+
+                    <a href="pages/tutorials.html" class="view-all">
+                        View all tutorials →
+                    </a>
+
+                </div>
+
+
+                <div class="course-grid" id="courseGrid">
+
+                    <!-- HTML -->
+                    <article class="course-card" data-course="html">
+
+                        <div class="course-top">
+                            <div class="course-icon html-icon">&lt;/&gt;</div>
+                            <span class="level beginner">Beginner</span>
+                        </div>
+
+                        <h3>HTML</h3>
+
+                        <p>
+                            Learn how to structure websites using
+                            HTML elements and tags.
+                        </p>
+
+                        <div class="course-info">
+                            <span>36 Lessons</span>
+                            <span>Beginner</span>
+                        </div>
+
+                        <a href="pages/course.html?course=html" class="course-link" target="_blank" rel="noopener">
+                            Explore HTML <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+
+                    </article>
+
+
+                    <!-- CSS -->
+                    <article class="course-card" data-course="css">
+
+                        <div class="course-top">
+                            <div class="course-icon css-icon">#</div>
+                            <span class="level beginner">Beginner</span>
+                        </div>
+
+                        <h3>CSS</h3>
+
+                        <p>
+                            Make your websites beautiful with
+                            colors, layouts and animations.
+                        </p>
+
+                        <div class="course-info">
+                            <span>15 units</span>
+                            <span>Beginner</span>
+                        </div>
+
+                        <a href="pages/course.html?course=css" class="course-link" target="_blank" rel="noopener">
+                            Explore CSS <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+
+                    </article>
+
+
+                    <!-- JAVASCRIPT -->
+                    <article class="course-card" data-course="javascript">
+
+                        <div class="course-top">
+                            <div class="course-icon js-icon">JS</div>
+                            <span class="level beginner">Beginner</span>
+                        </div>
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Understand programming and make
+                            your websites interactive.
+                        </p>
+
+                        <div class="course-info">
+                            <span>26 units</span>
+                            <span>Beginner</span>
+                        </div>
+
+                        <a href="pages/course.html?course=javascript" class="course-link" target="_blank" rel="noopener">
+                            Explore JavaScript <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+
+                    </article>
+
+
+                    <!-- WEB DEVELOPMENT -->
+                    <article class="course-card" data-course="web development">
+
+                        <div class="course-top">
+                            <div class="course-icon web-icon">⌘</div>
+                            <span class="level intermediate">Intermediate</span>
+                        </div>
+
+                        <h3>Web Development</h3>
+
+                        <p>
+                            Combine HTML, CSS and JavaScript
+                            to create complete projects.
+                        </p>
+
+                        <div class="course-info">
+                            <span>Guided roadmap</span>
+                            <span>Intermediate</span>
+                        </div>
+
+                        <a href="pages/course.html?course=web-development" class="course-link" target="_blank" rel="noopener">
+                            Explore Web Dev <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+
+                    </article>
+
+                    <article class="course-card" data-course="python">
+                        <div class="course-top">
+                            <div class="course-icon additional-icon">Py</div>
+                            <span class="level beginner">Beginner+</span>
+                        </div>
+                        <h3>Python</h3>
+                        <p>Learn a versatile programming language through its official tutorial.</p>
+                        <div class="course-info"><span>Official tutorial</span><span>Topic outline</span></div>
+                        <a href="pages/course.html?course=python" class="course-link" target="_blank" rel="noopener">
+                            Explore Python tutorial <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+                    </article>
+
+                    <article class="course-card" data-course="sql">
+                        <div class="course-top">
+                            <div class="course-icon additional-icon">SQL</div>
+                            <span class="level beginner">Beginner</span>
+                        </div>
+                        <h3>SQL</h3>
+                        <p>Practice querying and changing data with interactive SQL lessons.</p>
+                        <div class="course-info"><span>Interactive</span><span>Topic outline</span></div>
+                        <a href="pages/course.html?course=sql" class="course-link" target="_blank" rel="noopener">
+                            Explore SQL tutorial <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+                    </article>
+
+                    <article class="course-card" data-course="git version control">
+                        <div class="course-top">
+                            <div class="course-icon additional-icon">Git</div>
+                            <span class="level beginner">Beginner</span>
+                        </div>
+                        <h3>Git and version control</h3>
+                        <p>Track code changes, work with branches, and collaborate safely.</p>
+                        <div class="course-info"><span>Official book</span><span>Topic outline</span></div>
+                        <a href="pages/course.html?course=git" class="course-link" target="_blank" rel="noopener">
+                            Explore Git tutorial <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+                    </article>
+
+                    <article class="course-card" data-course="react">
+                        <div class="course-top">
+                            <div class="course-icon additional-icon">R</div>
+                            <span class="level intermediate">Intermediate</span>
+                        </div>
+                        <h3>React</h3>
+                        <p>Build user interfaces with components, events, and state.</p>
+                        <div class="course-info"><span>Official guide</span><span>Topic outline</span></div>
+                        <a href="pages/course.html?course=react" class="course-link" target="_blank" rel="noopener">
+                            Explore React tutorial <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+                    </article>
+
+                    <article class="course-card" data-course="typescript">
+                        <div class="course-top">
+                            <div class="course-icon additional-icon">TS</div>
+                            <span class="level intermediate">Intermediate</span>
+                        </div>
+                        <h3>TypeScript</h3>
+                        <p>Add static types to JavaScript and catch more mistakes while coding.</p>
+                        <div class="course-info"><span>Official handbook</span><span>Topic outline</span></div>
+                        <a href="pages/course.html?course=typescript" class="course-link" target="_blank" rel="noopener">
+                            Explore TypeScript tutorial <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+                    </article>
+
+                    <article class="course-card" data-course="node.js nodejs backend">
+                        <div class="course-top">
+                            <div class="course-icon additional-icon">N</div>
+                            <span class="level intermediate">Intermediate</span>
+                        </div>
+                        <h3>Node.js</h3>
+                        <p>Use JavaScript outside the browser and learn server-side foundations.</p>
+                        <div class="course-info"><span>Official learning</span><span>Topic outline</span></div>
+                        <a href="pages/course.html?course=nodejs" class="course-link" target="_blank" rel="noopener">
+                            Explore Node.js tutorial <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+                    </article>
+
+                    <article class="course-card" data-course="web security cybersecurity">
+                        <div class="course-top">
+                            <div class="course-icon additional-icon">Sec</div>
+                            <span class="level intermediate">Intermediate</span>
+                        </div>
+                        <h3>Web security</h3>
+                        <p>Understand common web risks and the basics of safer development.</p>
+                        <div class="course-info"><span>MDN guide</span><span>Topic outline</span></div>
+                        <a href="pages/course.html?course=web-security" class="course-link" target="_blank" rel="noopener">
+                            Explore security tutorial <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+                    </article>
+
+                    <article class="course-card" data-course="deployment publishing">
+                        <div class="course-top">
+                            <div class="course-icon additional-icon">Web</div>
+                            <span class="level beginner">Beginner</span>
+                        </div>
+                        <h3>Publish a website</h3>
+                        <p>Learn the steps to put a finished website online.</p>
+                        <div class="course-info"><span>MDN guide</span><span>Topic outline</span></div>
+                        <a href="pages/course.html?course=publishing" class="course-link" target="_blank" rel="noopener">
+                            Explore publishing tutorial <span aria-hidden="true"><img class="course-arrow-icon" src="assets/icons/right-arrow.png" alt=""></span>
+                        </a>
+                    </article>
+
+                    <p class="no-results" id="noResults" hidden>
+                        No matching courses found.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <aside class="google-test-ad container" aria-label="Advertisement">
+            <span class="google-test-ad-label">Advertisement</span>
+            <div class="google-test-ad-slot" id="home-test-ad" data-google-test-ad></div>
+        </aside>
+
+        <!-- ROADMAP SECTION -->
+        <section class="roadmap-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">YOUR JOURNEY</span>
+                        <h2>Follow your roadmap</h2>
+                        <p>A simple path from beginner to builder.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="roadmap-grid">
+
+                    <a class="roadmap-card" href="pages/tutorials.html#html">
+                        <span class="roadmap-number">01</span>
+                        <div class="roadmap-icon">01</div>
+                        <h3>Learn HTML</h3>
+                        <p>Understand the structure of websites.</p>
+                        <span class="roadmap-status">START HERE</span>
+                    </a>
+
+                    <a class="roadmap-card" href="pages/course.html?course=css">
+                        <span class="roadmap-number">02</span>
+                        <div class="roadmap-icon">02</div>
+                        <h3>Learn CSS</h3>
+                        <p>Style and design beautiful interfaces.</p>
+                        <span class="roadmap-status">NEXT STEP</span>
+                    </a>
+
+                    <a class="roadmap-card" href="pages/course.html?course=javascript">
+                        <span class="roadmap-number">03</span>
+                        <div class="roadmap-icon">03</div>
+                        <h3>Learn JavaScript</h3>
+                        <p>Bring your websites to life.</p>
+                        <span class="roadmap-status">LEVEL UP</span>
+                    </a>
+
+                    <a class="roadmap-card" href="pages/playground.html">
+                        <span class="roadmap-number">04</span>
+                        <div class="roadmap-icon">04</div>
+                        <h3>Build Projects</h3>
+                        <p>Turn your knowledge into real projects.</p>
+                        <span class="roadmap-status">CREATE</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA SECTION -->
+        <section class="cta-section container">
+
+            <div class="cta-content">
+
+                <span class="section-label">START TODAY</span>
+
+                <h2>
+                    Your next big idea
+                    starts with <span>one line of code.</span>
+                </h2>
+
+                <p>
+                    Take your first step into programming.
+                    Learn something new and create something amazing.
+                </p>
+
+                <a href="pages/tutorials.html" class="btn-light">
+                    Start Learning Now →
+                </a>
+
+            </div>
+
+            <div class="cta-decoration">&lt;/&gt;</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo footer-logo">
+                        <span class="logo-icon">&lt;/&gt;</span>
+                        Tutocode<span class="logo-dot">.</span>
+                    </a>
+
+                    <p>
+                        Making programming simple,
+                        one lesson at a time.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Explore</h4>
+                    <a href="index.html">Home</a>
+                    <a href="pages/tutorials.html">Tutorials</a>
+                    <a href="pages/playground.html">Playground</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Information</h4>
+                    <a href="pages/about.html">About Us</a>
+                    <a href="pages/tutorials.html">Get started</a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>© <span id="year"></span> Tutocode. All rights reserved.</p>
+
+                <p>Designed for curious minds. ✦</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/google-test-ads.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

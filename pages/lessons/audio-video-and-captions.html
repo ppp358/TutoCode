@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Embed accessible HTML audio and video with controls and text tracks.">
+    <meta property="og:title" content="Audio, Video, and Captions | Tutocode">
+    <meta property="og:description" content="Embed accessible HTML audio and video with controls and text tracks.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Audio, Video, and Captions | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-3">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">IMAGES, MEDIA, AND DATA · LESSON 16</p><h1 id="lesson-title">Audio, video, and captions</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Use native <code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code> elements to provide browser media controls. Avoid starting media without user action.</p>
+            <pre class="lesson-code-block"><code>&lt;video controls width="800"&gt;
+    &lt;source src="lesson.mp4" type="video/mp4"&gt;
+    &lt;track kind="captions" src="lesson-en.vtt"
+           srclang="en" label="English" default&gt;
+    Your browser does not support HTML video.
+&lt;/video&gt;</code></pre>
+            <h2>Provide alternatives</h2>
+            <ul><li>Add captions for spoken words and meaningful sound.</li><li>Provide transcripts for audio-only and complex video.</li><li>Offer compatible media formats with multiple <code>&lt;source&gt;</code> elements.</li></ul>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="media-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>
+

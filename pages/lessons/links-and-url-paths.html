@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Learn relative and absolute URL paths and common link destinations.">
+    <meta property="og:title" content="Links and URL Paths | Tutocode">
+    <meta property="og:description" content="Learn relative and absolute URL paths and common link destinations.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Links and URL Paths | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-2">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">TEXT, LINKS, AND STRUCTURE · LESSON 08</p><h1 id="lesson-title">Links and URL paths</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>The <code>&lt;a&gt;</code> element creates a link. Its <code>href</code> attribute names the destination.</p>
+            <h2>Link destinations</h2>
+            <pre class="lesson-code-block"><code>&lt;a href="about.html"&gt;About&lt;/a&gt;
+&lt;a href="../index.html"&gt;Home&lt;/a&gt;
+&lt;a href="#contact"&gt;Jump to contact&lt;/a&gt;
+&lt;a href="mailto:hello@example.com"&gt;Email us&lt;/a&gt;
+&lt;a href="tel:+123456789"&gt;Call us&lt;/a&gt;
+&lt;a href="https://example.com"&gt;Example website&lt;/a&gt;</code></pre>
+            <p>Relative paths begin at the current file. Absolute URLs include the full protocol and domain. A fragment beginning with <code>#</code> points to an element with a matching <code>id</code>.</p>
+            <h2>Remember</h2><p>Test links from the same folder structure used by the published website. Use meaningful, readable paths and include the correct protocol for external URLs.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="links-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>

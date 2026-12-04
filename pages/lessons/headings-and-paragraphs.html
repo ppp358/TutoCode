@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Learn to organize web page text with HTML headings and paragraphs.">
+    <meta property="og:title" content="Headings and Paragraphs | Tutocode">
+    <meta property="og:description" content="Learn to organize web page text with HTML headings and paragraphs.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Headings and Paragraphs | Tutocode</title>
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    
+<link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/lesson.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+            <a class="back-link" href="../tutorials.html#module-1">← Back to HTML lessons</a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">HTML FOUNDATIONS · LESSON 05</p>
+        <h1 id="lesson-title">Headings and paragraphs</h1>
+
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Headings and paragraphs give text on a web page a clear structure. Headings name topics and subtopics; paragraphs hold the text that explains them.</p>
+
+            <h2>Use headings to show structure</h2>
+            <p>HTML has six heading levels, from <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>. The <code>&lt;h1&gt;</code> is the top-level heading, usually the page's main title. Use <code>&lt;h2&gt;</code> for major sections, then <code>&lt;h3&gt;</code> for sections within those, continuing to <code>&lt;h6&gt;</code> for deeper levels.</p>
+            <p>Choose a heading for its place in the content, not for its default size. Follow a logical order and avoid skipping levels—for example, use an <code>&lt;h3&gt;</code> after an <code>&lt;h2&gt;</code> when it is a subsection. CSS can change how any heading looks.</p>
+
+            <h2>Write paragraphs for related text</h2>
+            <p>The <code>&lt;p&gt;</code> element marks a paragraph. Use a separate paragraph for each related group of sentences. Browsers display paragraphs as blocks with space between them; blank lines in your HTML source are just for readability.</p>
+
+            <h2>Example</h2>
+            <pre class="lesson-code-block"><code>&lt;h1&gt;My Website&lt;/h1&gt;
+
+&lt;h2&gt;About Me&lt;/h2&gt;
+&lt;p&gt;Hello! I'm learning HTML and building my first website.&lt;/p&gt;
+
+&lt;h3&gt;My Hobbies&lt;/h3&gt;
+&lt;p&gt;I enjoy coding and learning new things.&lt;/p&gt;</code></pre>
+            <p>Here, “My Hobbies” is a subsection of “About Me,” so it uses <code>&lt;h3&gt;</code>. Each paragraph contains text related to the heading above it.</p>
+
+            <h2>Remember</h2>
+            <p>Use headings to organize sections in a logical order and paragraphs to write their content. If you want text to look larger or smaller, use CSS rather than choosing a heading level for its appearance.</p>
+        </article>
+
+        <aside class="google-test-ad" aria-label="Advertisement">
+            <span class="google-test-ad-label">Advertisement</span>
+            <div class="google-test-ad-slot" id="headings-paragraphs-test-ad" data-google-test-ad></div>
+        </aside>
+    </main>
+
+    <script src="../../js/google-test-ads.js"></script>
+    <script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+
+</html>

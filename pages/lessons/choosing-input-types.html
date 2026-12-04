@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Choose HTML input types that match and validate user answers.">
+    <meta property="og:title" content="Choosing Input Types | Tutocode">
+    <meta property="og:description" content="Choose HTML input types that match and validate user answers.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Choosing Input Types | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-4">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">FORMS THAT WORK · LESSON 21</p><h1 id="lesson-title">Choosing input types</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>The <code>type</code> attribute gives browsers a suitable control and keyboard for the expected answer.</p>
+            <pre class="lesson-code-block"><code>&lt;input type="email" name="email"&gt;
+&lt;input type="url" name="website"&gt;
+&lt;input type="tel" name="phone"&gt;
+&lt;input type="date" name="event-date"&gt;
+&lt;input type="number" name="tickets" min="1" max="10"&gt;
+&lt;input type="search" name="query"&gt;
+&lt;input type="password" name="password"&gt;</code></pre>
+            <h2>Choose for meaning</h2>
+            <p>Use <code>email</code> for addresses and <code>tel</code> for telephone numbers. Use <code>checkbox</code> for independent choices and <code>radio</code> for one choice from a named group.</p>
+            <p>Input types improve user experience but do not guarantee valid or secure data. The server must validate all submissions.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="input-types-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>
+

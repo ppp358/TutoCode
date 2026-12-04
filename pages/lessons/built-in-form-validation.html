@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Use HTML built-in form validation attributes for helpful constraints.">
+    <meta property="og:title" content="Built-in Form Validation | Tutocode">
+    <meta property="og:description" content="Use HTML built-in form validation attributes for helpful constraints.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Built-in Form Validation | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-4">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">FORMS THAT WORK · LESSON 23</p><h1 id="lesson-title">Built-in form validation</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>HTML constraints can prevent a form from submitting when a required or invalid answer is present.</p>
+            <pre class="lesson-code-block"><code>&lt;input type="text"
+       name="username"
+       required
+       minlength="3"
+       maxlength="20"
+       pattern="[A-Za-z0-9]+"&gt;
+
+&lt;input type="number" name="age"
+       min="13" max="120"&gt;</code></pre>
+            <h2>Useful constraints</h2>
+            <ul><li><code>required</code> prevents an empty answer.</li><li><code>minlength</code> and <code>maxlength</code> limit text length.</li><li><code>min</code>, <code>max</code>, and <code>step</code> constrain numbers and dates.</li><li><code>pattern</code> applies a regular expression to a text value.</li></ul>
+            <p>Always repeat validation on the server and show clear instructions for complex formats.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="form-validation-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>
+

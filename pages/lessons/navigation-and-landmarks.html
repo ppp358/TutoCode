@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Use semantic navigation and landmark elements to organize a webpage.">
+    <meta property="og:title" content="Navigation and Landmark Elements | Tutocode">
+    <meta property="og:description" content="Use semantic navigation and landmark elements to organize a webpage.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Navigation and Landmark Elements | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-2">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">TEXT, LINKS, AND STRUCTURE · LESSON 10</p><h1 id="lesson-title">Navigation and landmark elements</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Landmarks communicate the purpose of major page regions to browsers and assistive technologies.</p>
+            <pre class="lesson-code-block"><code>&lt;header&gt;
+    &lt;nav aria-label="Main navigation"&gt;
+        &lt;a href="/"&gt;Home&lt;/a&gt;
+        &lt;a href="/tutorials"&gt;Tutorials&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;Main page content&lt;/main&gt;
+&lt;aside&gt;Related content&lt;/aside&gt;
+&lt;footer&gt;Copyright information&lt;/footer&gt;</code></pre>
+            <h2>Use one clear main region</h2>
+            <p><code>&lt;main&gt;</code> contains the unique content of the page. Use it once per document. <code>&lt;header&gt;</code> and <code>&lt;footer&gt;</code> describe introductory or closing content and can appear for sections as well as the whole page.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="landmarks-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>

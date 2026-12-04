@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Embed external HTML content safely with iframe sandbox and permissions.">
+    <meta property="og:title" content="Embedding External Content Safely | Tutocode">
+    <meta property="og:description" content="Embed external HTML content safely with iframe sandbox and permissions.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Embedding External Content Safely | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-5">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">MODERN AND ADVANCED HTML · LESSON 28</p><h1 id="lesson-title">Embedding external content safely</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>An <code>&lt;iframe&gt;</code> embeds another browsing context. Restrict it to only the capabilities it needs.</p>
+            <pre class="lesson-code-block"><code>&lt;iframe
+    src="https://example.com/player"
+    title="Example video player"
+    loading="lazy"
+    sandbox=""
+    referrerpolicy="no-referrer"
+    allowfullscreen&gt;
+&lt;/iframe&gt;</code></pre>
+            <h2>Apply the least privilege</h2>
+            <p>The <code>sandbox</code> attribute disables scripts and form submission unless permissions are explicitly added. Use <code>allow</code> only for browser features the embedded service genuinely requires, such as fullscreen or a camera. Always provide a useful <code>title</code>.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="embedding-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>

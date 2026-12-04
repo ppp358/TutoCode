@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Write HTML, CSS, and JavaScript, then run your code in a safe preview.">
+    <meta property="og:title" content="Code Playground | Tutocode">
+    <meta property="og:description" content="Write HTML, CSS, and JavaScript, then run your code in a safe preview.">
+    <meta property="og:type" content="website">
+    <title>Code Playground | Tutocode</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+<link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/playground.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#playground">Skip to main content</a>
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="playground.html" class="active" aria-current="page">Playground</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+
+            <a href="tutorials.html" class="nav-button">Learn HTML <span>→</span></a>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="playground">
+        <section class="playground-hero container" aria-labelledby="playground-title">
+            <a class="back-link" href="../index.html">← Back to Tutocode</a>
+            <h1 id="playground-title">Experiment with HTML, CSS, and JavaScript.</h1>
+        </section>
+
+        <section class="playground-workspace container" aria-label="Interactive code playground">
+            <div class="playground-toolbar">
+                <div class="playground-tabs" role="group" aria-label="Toggle workspace panels">
+                    <button class="playground-tab is-active" id="panel-toggle-html" type="button"
+                        aria-pressed="true" aria-controls="panel-html" data-panel-toggle="html">HTML</button>
+                    <button class="playground-tab" id="panel-toggle-css" type="button"
+                        aria-pressed="false" aria-controls="panel-css" data-panel-toggle="css">CSS</button>
+                    <button class="playground-tab" id="panel-toggle-javascript" type="button"
+                        aria-pressed="false" aria-controls="panel-javascript" data-panel-toggle="javascript">JavaScript</button>
+                    <button class="playground-tab" id="panel-toggle-other" type="button"
+                        aria-pressed="false" aria-controls="panel-other" data-panel-toggle="other">More languages</button>
+                    <button class="playground-tab" id="panel-toggle-console" type="button"
+                        aria-pressed="false" aria-controls="panel-console" data-panel-toggle="console">Console</button>
+                    <button class="playground-tab is-active" id="panel-toggle-output" type="button"
+                        aria-pressed="true" aria-controls="panel-output" data-panel-toggle="output">Output</button>
+                </div>
+                <div class="playground-actions">
+                    <button class="playground-tool-button" id="newProject" type="button" title="Start a blank project">New</button>
+                    <button class="playground-tool-button" id="saveCode" type="button" title="Save this draft on this device (Ctrl/Cmd+S)">Save</button>
+                    <button class="playground-tool-button" id="shareCode" type="button">Share</button>
+                    <button class="playground-tool-button" id="downloadCode" type="button">Download HTML</button>
+                    <button class="playground-tool-button" id="downloadProjectFiles" type="button" title="Download the HTML, CSS, and JavaScript source files">Files</button>
+                    <button class="playground-reset" id="resetCode" type="button">Reset example</button>
+                    <button class="playground-auto-run" id="autoRunCode" type="button" aria-pressed="false">
+                        Auto-run <span class="playground-auto-run-status" id="autoRunStatus">Off</span>
+                    </button>
+                    <button class="playground-run" id="runCode" type="button" title="Run HTML, CSS, or JavaScript (Ctrl/Cmd+Enter)">Run code <span aria-hidden="true">▶</span></button>
+                </div>
+            </div>
+
+            <div class="playground-utility-row" id="playgroundHelpRow">
+                <p class="playground-help" id="editor-help">The runner executes HTML, CSS, and JavaScript in a sandbox. Other language modes are editable examples only. Use <strong>Ctrl/Cmd+Enter</strong> to run web code and <strong>Ctrl/Cmd+S</strong> to save.</p>
+                <button class="playground-help-toggle" id="togglePlaygroundHelp" type="button" aria-controls="editor-help" aria-expanded="true" hidden>Hide tips</button>
+                <p class="playground-save-status" id="saveStatus" aria-live="polite">Changes are saved in this browser.</p>
+            </div>
+            <div class="playground-share-panel" id="sharePanel" hidden>
+                <label for="shareLink">Shareable link</label>
+                <input id="shareLink" type="text" readonly>
+                <button class="playground-tool-button" id="copyShareLink" type="button">Copy link</button>
+                <button class="playground-tool-button" id="closeSharePanel" type="button" aria-label="Close share link">Close</button>
+            </div>
+
+            <div class="playground-layout">
+                <section class="playground-editor-card" aria-label="Code editor and console">
+                    <div class="playground-panel" id="panel-html" role="region" aria-labelledby="panel-toggle-html">
+                        <label class="editor-label" for="editor-html">HTML <span>Page content</span></label>
+                        <div class="editor-surface">
+                            <pre class="editor-line-numbers" id="lines-html" aria-hidden="true"></pre>
+                            <pre class="editor-highlight" id="highlight-html" aria-hidden="true"></pre>
+                            <textarea class="playground-editor" id="editor-html" aria-describedby="editor-help diagnostic-html"
+                                aria-autocomplete="list" aria-controls="completion-html" aria-expanded="false" spellcheck="false"
+                                autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+                            <div class="completion-menu" id="completion-html" role="listbox" aria-label="HTML code suggestions" hidden></div>
+                        </div>
+                        <p class="editor-diagnostic-status" id="diagnostic-html" aria-live="polite"></p>
+                    </div>
+
+                    <div class="playground-panel" id="panel-css" role="region" aria-labelledby="panel-toggle-css" hidden>
+                        <label class="editor-label" for="editor-css">CSS <span>Page styles</span></label>
+                        <div class="editor-surface">
+                            <pre class="editor-line-numbers" id="lines-css" aria-hidden="true"></pre>
+                            <pre class="editor-highlight" id="highlight-css" aria-hidden="true"></pre>
+                            <textarea class="playground-editor" id="editor-css" aria-describedby="editor-help diagnostic-css"
+                                aria-autocomplete="list" aria-controls="completion-css" aria-expanded="false" spellcheck="false"
+                                autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+                            <div class="completion-menu" id="completion-css" role="listbox" aria-label="CSS code suggestions" hidden></div>
+                        </div>
+                        <p class="editor-diagnostic-status" id="diagnostic-css" aria-live="polite"></p>
+                    </div>
+
+                    <div class="playground-panel" id="panel-javascript" role="region" aria-labelledby="panel-toggle-javascript" hidden>
+                        <label class="editor-label" for="editor-javascript">JavaScript <span>Page behavior</span></label>
+                        <div class="editor-surface">
+                            <pre class="editor-line-numbers" id="lines-javascript" aria-hidden="true"></pre>
+                            <pre class="editor-highlight" id="highlight-javascript" aria-hidden="true"></pre>
+                            <textarea class="playground-editor" id="editor-javascript"
+                                aria-describedby="editor-help diagnostic-javascript" aria-autocomplete="list"
+                                aria-controls="completion-javascript" aria-expanded="false" spellcheck="false"
+                                autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+                            <div class="completion-menu" id="completion-javascript" role="listbox"
+                                aria-label="JavaScript code suggestions" hidden></div>
+                        </div>
+                        <p class="editor-diagnostic-status" id="diagnostic-javascript" aria-live="polite"></p>
+                    </div>
+
+                    <div class="playground-panel" id="panel-other" role="region" aria-labelledby="panel-toggle-other" hidden>
+                        <div class="editor-label">
+                            <label for="editor-other">Other language</label>
+                            <select class="playground-language-select" id="other-language-select" aria-label="Select code language">
+                                <option value="python">Python</option>
+                                <option value="sql">SQL</option>
+                                <option value="git">Git</option>
+                                <option value="react">React (JSX)</option>
+                                <option value="typescript">TypeScript</option>
+                                <option value="nodejs">Node.js</option>
+                            </select>
+                        </div>
+                        <p class="playground-language-notice" id="other-language-notice" role="note">
+                            This editor is for writing and reviewing examples. The built-in runner does not execute this language.
+                        </p>
+                        <div class="editor-surface">
+                            <pre class="editor-line-numbers" id="lines-other" aria-hidden="true"></pre>
+                            <textarea class="playground-editor plain-code-editor" id="editor-other"
+                                aria-describedby="editor-help other-language-notice" spellcheck="false"
+                                autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="playground-panel console-panel" id="panel-console" role="region"
+                        aria-labelledby="panel-toggle-console" hidden>
+                        <div class="console-heading">
+                            <span class="editor-label">Console <span>Messages from your code</span></span>
+                            <button class="console-clear" id="clearConsole" type="button">Clear</button>
+                        </div>
+                        <p class="console-empty" id="consoleEmpty">Run your code to see messages here.</p>
+                        <ol class="console-output" id="consoleOutput" aria-live="polite" aria-relevant="additions text"></ol>
+                    </div>
+                </section>
+
+                <div class="playground-splitter" id="playgroundSplitter" role="separator" aria-label="Resize editor and output panels"
+                    aria-orientation="vertical" aria-valuemin="30" aria-valuemax="70" aria-valuenow="55" tabindex="0"
+                    title="Drag with either mouse button, or use the arrow keys to resize">
+                    <span aria-hidden="true">↔</span>
+                </div>
+
+                <section class="playground-output-card" id="panel-output" aria-labelledby="output-title">
+                    <div class="output-heading">
+                        <div>
+                            <h2 id="output-title">Output</h2>
+                            <p id="outputDescription">Preview runs in a sandbox.</p>
+                        </div>
+                        <div class="preview-controls" role="group" aria-label="Preview controls">
+                            <button class="preview-device is-active" type="button" data-preview-device="desktop"
+                                aria-pressed="true" title="Desktop preview">Desktop</button>
+                            <button class="preview-device" type="button" data-preview-device="tablet"
+                                aria-pressed="false" title="Tablet preview">Tablet</button>
+                            <button class="preview-device" type="button" data-preview-device="mobile"
+                                aria-pressed="false" title="Mobile preview">Mobile</button>
+                            <button class="preview-icon-button" id="refreshPreview" type="button" aria-label="Refresh preview"
+                                title="Refresh preview">↻</button>
+                            <button class="preview-icon-button" id="fullscreenPreview" type="button" aria-label="Fullscreen preview"
+                                title="Fullscreen preview">⛶</button>
+                        </div>
+                    </div>
+                    <div class="unsupported-preview" id="unsupportedPreview" hidden>
+                        <strong id="unsupported-preview-title">This language is not executed here.</strong>
+                        <p id="unsupported-preview-description">You can edit and save this example in the playground. Use the linked language guide or a local runtime to run it.</p>
+                    </div>
+                    <div class="preview-stage" id="previewStage" data-device="desktop">
+                        <iframe class="playground-preview" id="codePreview" title="Your code output"
+                            sandbox="allow-scripts"></iframe>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container playground-footer">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+            <p>© <span id="year"></span> Tutocode</p>
+            <a href="#playground">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/playground.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

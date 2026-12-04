@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Label HTML table headings and relationships accessibly.">
+    <meta property="og:title" content="Accessible Table Relationships | Tutocode">
+    <meta property="og:description" content="Label HTML table headings and relationships accessibly.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Accessible Table Relationships | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-3">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">IMAGES, MEDIA, AND DATA · LESSON 18</p><h1 id="lesson-title">Accessible table relationships</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Clear headings let screen readers associate every data cell with the correct row and column.</p>
+            <pre class="lesson-code-block"><code>&lt;table&gt;
+    &lt;caption&gt;Weekly study schedule&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th scope="col"&gt;Day&lt;/th&gt;
+            &lt;th scope="col"&gt;Topic&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;Monday&lt;/th&gt;
+            &lt;td&gt;HTML&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+            <h2>Remember</h2>
+            <p>Use <code>&lt;caption&gt;</code> for the table's title. Use <code>scope="col"</code> for column headers and <code>scope="row"</code> for row headers. Use <code>colspan</code> or <code>rowspan</code> only when a cell truly spans multiple cells.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="table-accessibility-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>
+

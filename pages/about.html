@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how Tutocode makes coding approachable with simple lessons, practical guidance, and a supportive learning environment.">
+    <meta property="og:title" content="About Tutocode">
+    <meta property="og:description" content="Learn how Tutocode makes coding approachable with simple lessons, practical guidance, and a supportive learning environment.">
+    <meta property="og:type" content="website">
+    <title>About Tutocode</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    
+<link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="playground.html">Playground</a></li>
+                <li><a href="about.html" class="active" aria-current="page">About</a></li>
+            </ul>
+
+            <a href="tutorials.html" class="nav-button">Start learning <span>→</span></a>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content" class="about-page">
+        <section class="container about-hero" aria-labelledby="about-title">
+            <a class="back-link" href="../index.html">← Back to Tutocode</a>
+            <p class="curriculum-eyebrow">ABOUT US</p>
+            <h1 id="about-title">Learn without the overwhelm.</h1>
+            <p>We build simple, useful learning experiences for people who are curious about the web. Every lesson is meant to be clear and practical, so you can understand the basics and start building with confidence.</p>
+        </section>
+
+        <section class="container about-grid" aria-label="Our approach">
+            <article class="about-card">
+                <span class="label">Our mission</span>
+                <h2>Make coding feel approachable.</h2>
+                <p>We believe good tutorials should explain the why behind the code, not just the syntax. That means practical examples, short explanations, and a steady path for beginners.</p>
+            </article>
+
+            <article class="about-card">
+                <span class="label">How we teach</span>
+                <h2>Practice before perfection.</h2>
+                <p>From HTML basics to interactive JavaScript, each lesson focuses on a real skill. You learn by doing, then you try it in the playground to see the results immediately.</p>
+            </article>
+
+            <article class="about-card">
+                <span class="label">What you get</span>
+                <h2>Clear structure, friendly pacing.</h2>
+                <p>We keep the pathway simple: a roadmap, a playground, and straightforward explanations that help you move from first page to first project without confusion.</p>
+            </article>
+        </section>
+
+        <aside class="google-test-ad container" aria-label="Advertisement">
+            <span class="google-test-ad-label">Advertisement</span>
+            <div class="google-test-ad-slot" id="about-test-ad" data-google-test-ad></div>
+        </aside>
+
+        <section class="container contact-panel" id="next-steps" aria-labelledby="contact-title">
+            <h2 id="contact-title">Start your learning journey today.</h2>
+            <p>Whether you want to build a portfolio, learn a new skill, or finally understand how websites work, Tutocode is designed to help you take the next step.</p>
+            <div class="cta-row">
+                <a class="contact-link" href="tutorials.html">Browse tutorials</a>
+                <a class="contact-link secondary" href="playground.html">Open the playground</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo footer-logo">
+                        <span class="logo-icon">&lt;/&gt;</span>
+                        Tutocode<span class="logo-dot">.</span>
+                    </a>
+                    <p>Making programming simple, one lesson at a time.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="tutorials.html">Tutorials</a>
+                    <a href="playground.html">Playground</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Information</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="tutorials.html">Get started</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> Tutocode. All rights reserved.</p>
+                <p>Designed for curious minds. ✦</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/google-test-ads.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

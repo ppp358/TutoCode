@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Learn how HTML page titles, descriptions, character encoding, and viewport settings help browsers and search engines.">
+    <meta property="og:title" content="Page Metadata That Matters | Tutocode">
+    <meta property="og:description" content="Learn how HTML page titles, descriptions, character encoding, and viewport settings help browsers and search engines.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Page Metadata That Matters | Tutocode</title>
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    
+<link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/lesson.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+            <a class="back-link" href="../tutorials.html#module-1">← Back to HTML lessons</a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">HTML FOUNDATIONS · LESSON 04</p>
+        <h1 id="lesson-title">Page metadata that matters</h1>
+
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Metadata is information about a web page. It lives inside the document's <code>&lt;head&gt;</code> and helps browsers display the page and search engines describe it.</p>
+
+            <h2>1. Give the page a title</h2>
+            <p>The <code>&lt;title&gt;</code> element names your page. Browsers show it in the tab and may use it for bookmarks and search results.</p>
+            <pre class="lesson-code-block"><code>&lt;title&gt;My First Website&lt;/title&gt;</code></pre>
+
+            <h2>2. Describe the page</h2>
+            <p>A description summarizes the page for search engines. It may appear as the page's search-result snippet, although search engines can choose different text.</p>
+            <pre class="lesson-code-block"><code>&lt;meta name="description" content="Welcome to my first website."&gt;</code></pre>
+
+            <h2>3. Set the text encoding</h2>
+            <p>Character encoding tells the browser how to read the characters in your file. UTF-8 supports a wide range of letters and symbols, so it is the standard choice for most pages.</p>
+            <pre class="lesson-code-block"><code>&lt;meta charset="UTF-8"&gt;</code></pre>
+
+            <h2>4. Configure the viewport</h2>
+            <p>The viewport setting tells mobile browsers to use the device's screen width when laying out the page. It helps responsive styles work as intended; by itself, it does not make a layout responsive.</p>
+            <pre class="lesson-code-block"><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+
+            <h2>Put the metadata together</h2>
+            <pre class="lesson-code-block"><code>&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Website&lt;/title&gt;
+    &lt;meta name="description" content="Welcome to my first website."&gt;
+&lt;/head&gt;</code></pre>
+
+            <h2>Remember</h2>
+            <p>Metadata usually does not appear in the page's main content. The title appears in the browser tab; the other settings give browsers and search engines useful information about the page.</p>
+        </article>
+
+        <aside class="google-test-ad" aria-label="Advertisement">
+            <span class="google-test-ad-label">Advertisement</span>
+            <div class="google-test-ad-slot" id="page-metadata-test-ad" data-google-test-ad></div>
+        </aside>
+    </main>
+
+    <script src="../../js/google-test-ads.js"></script>
+    <script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+
+</html>

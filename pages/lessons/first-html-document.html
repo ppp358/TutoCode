@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Learn the parts of an HTML document and write your first complete web page.">
+    <meta property="og:title" content="Your First HTML Document | Tutocode">
+    <meta property="og:description" content="Learn the parts of an HTML document and write your first complete web page.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Your First HTML Document | Tutocode</title>
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    
+<link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/lesson.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+            <a class="back-link" href="../tutorials.html#module-1">← Back to HTML lessons</a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">HTML FOUNDATIONS · LESSON 03</p>
+        <h1 id="lesson-title">Your first HTML document</h1>
+
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>An HTML document gives the browser the structure and information it needs to display a web page. Start with the standard document structure, then add your own content inside it.</p>
+
+            <h2>1. Start with the doctype</h2>
+            <p><code>&lt;!DOCTYPE html&gt;</code> goes at the top of the file. It tells browsers to interpret the page using modern HTML standards. It is a declaration, not an HTML element.</p>
+
+            <h2>2. Set the page language</h2>
+            <p>The <code>&lt;html&gt;</code> element wraps the whole document. Its <code>lang</code> attribute identifies the page language. For an English page, write <code>&lt;html lang="en"&gt;</code>; this helps browsers and assistive technologies interpret the text correctly.</p>
+
+            <h2>3. Add information in the head</h2>
+            <p>The <code>&lt;head&gt;</code> contains information about the page rather than its main content. A title appears in the browser tab, while character encoding and viewport settings help the page display correctly.</p>
+
+            <h2>4. Put page content in the body</h2>
+            <p>The <code>&lt;body&gt;</code> contains the content rendered in the page, such as headings, paragraphs, images, and buttons.</p>
+
+            <h2>A complete first document</h2>
+            <pre class="lesson-code-block"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, World!&lt;/h1&gt;
+    &lt;p&gt;This is my first web page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+            <h2>Remember</h2>
+            <p>Put the doctype first, set the document language on the <code>&lt;html&gt;</code> element, keep page information in the <code>&lt;head&gt;</code>, and place rendered content in the <code>&lt;body&gt;</code>.</p>
+        </article>
+
+        <aside class="google-test-ad" aria-label="Advertisement">
+            <span class="google-test-ad-label">Advertisement</span>
+            <div class="google-test-ad-slot" id="first-html-document-test-ad" data-google-test-ad></div>
+        </aside>
+    </main>
+
+    <script src="../../js/google-test-ads.js"></script>
+    <script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+
+</html>

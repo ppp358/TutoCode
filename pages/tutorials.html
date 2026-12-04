@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A practical learning path covering HTML, CSS, JavaScript, accessibility, and real-world web development fundamentals.">
+    <meta property="og:title" content="Web Development Tutorials | Tutocode">
+    <meta property="og:description" content="A practical learning path covering HTML, CSS, JavaScript, accessibility, and real-world web development fundamentals.">
+    <meta property="og:type" content="website">
+    <title>Web Development Tutorials | Tutocode</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+    <script>
+        try {
+            if (localStorage.getItem("codeflow-theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved theme preference.", error);
+        }
+    </script>
+
+    
+<link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/lesson.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#curriculum">Skip to main content</a>
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="tutorials.html" class="active" aria-current="page">Tutorials</a></li>
+                <li><a href="playground.html">Playground</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+
+            <a href="#curriculum" class="nav-button">View lessons <span>↓</span></a>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+                <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+                <span class="theme-toggle-label">Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="html" class="curriculum-page">
+        <section class="curriculum-hero container" aria-labelledby="course-title">
+            <a class="back-link" href="../index.html#courses">← All learning paths</a>
+            <p class="curriculum-eyebrow">WEB DEVELOPMENT LEARNING PATH · BEGINNER TO ADVANCED</p>
+            <h1 id="course-title">Build websites from the ground up.</h1>
+            <p class="curriculum-intro">
+                Learn HTML, CSS, and JavaScript together with a practical roadmap that covers structure, styling, interactivity, accessibility, and modern web fundamentals.
+            </p>
+            <p class="curriculum-intro">
+                No single course can cover every programming language, tool, or specialty. This on-site path focuses on front-end web development; the learning cards on the home page link to curated guides for complementary topics.
+            </p>
+            <div class="curriculum-meta" aria-label="Course overview">
+                <span><strong>36</strong> HTML lessons</span>
+                <span><strong>CSS + JavaScript</strong> learning tracks</span>
+                <span>Projects + references included</span>
+            </div>
+            <div class="curriculum-hero-actions">
+                <a class="btn-primary curriculum-start" href="#module-1">Start with HTML <span>→</span></a>
+                <a class="btn-secondary curriculum-secondary" href="#syllabus">View syllabus</a>
+                <a class="btn-secondary curriculum-secondary" href="#more-tutorials">Explore more tutorials</a>
+            </div>
+        </section>
+
+        <section class="curriculum-focus container" aria-label="Learning path overview">
+            <article class="focus-card">
+                <span class="focus-label">HTML</span>
+                <h3>Structure the web</h3>
+                <p>Learn the semantic elements, attributes, forms, media, and document structure behind every page.</p>
+            </article>
+            <article class="focus-card">
+                <span class="focus-label">CSS</span>
+                <h3>Design and layout</h3>
+                <p>Master selectors, colors, box model, flexbox, grid, responsive design, animations, and layout systems.</p>
+            </article>
+            <article class="focus-card">
+                <span class="focus-label">JavaScript</span>
+                <h3>Make it interactive</h3>
+                <p>From variables and functions to the DOM, events, APIs, async logic, and real browser behavior.</p>
+            </article>
+        </section>
+
+        <section class="syllabus-overview container" id="syllabus" aria-labelledby="syllabus-title">
+            <div class="curriculum-section-heading">
+                <div>
+                    <span class="section-label">COURSE OVERVIEW</span>
+                    <h2 id="syllabus-title">Core web-development syllabus</h2>
+                    <p>This roadmap covers key front-end foundations, but its CSS and JavaScript tracks are topic outlines rather than full, step-by-step lesson series. Use the linked references and guides to go deeper.</p>
+                </div>
+            </div>
+
+            <div class="syllabus-grid">
+                <article class="syllabus-card">
+                    <h3>HTML</h3>
+                    <ul>
+                        <li>Document structure and semantics</li>
+                        <li>Core HTML elements and commonly used attributes</li>
+                        <li>Forms, validation, media, tables, and accessibility</li>
+                        <li>Canvas, SVG, MathML, and web components</li>
+                        <li>Void elements, validation, and modern best practices</li>
+                    </ul>
+                </article>
+
+                <article class="syllabus-card">
+                    <h3>CSS</h3>
+                    <ul>
+                        <li>Selectors, cascade, specificity, and inheritance</li>
+                        <li>Colors, typography, box model, and layout systems</li>
+                        <li>Flexbox, grid, responsive design, and media queries</li>
+                        <li>Animations, transitions, transforms, and utilities</li>
+                        <li>Custom properties, container queries, and design tools</li>
+                    </ul>
+                </article>
+
+                <article class="syllabus-card">
+                    <h3>JavaScript</h3>
+                    <ul>
+                        <li>Variables, data types, operators, loops, and functions</li>
+                        <li>Objects, arrays, strings, math, dates, and regex</li>
+                        <li>DOM manipulation, events, browser objects, and APIs</li>
+                        <li>Fetch, async code, modules, and modern ES6+ features</li>
+                        <li>Web storage, security, performance, and debugging</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+
+
+        <aside class="google-test-ad container" aria-label="Advertisement">
+            <span class="google-test-ad-label">Advertisement</span>
+            <div class="google-test-ad-slot" id="tutorials-test-ad" data-google-test-ad></div>
+        </aside>
+
+        <section class="curriculum-section" id="curriculum" aria-labelledby="curriculum-title">
+            <div class="container curriculum-container">
+                <div class="curriculum-section-heading">
+                    <div>
+                        <span class="section-label">THE COURSE</span>
+                        <h2 id="curriculum-title">Your web-development roadmap</h2>
+                        <p>Continue through HTML, then build your skills with CSS and JavaScript.</p>
+                    </div>
+                    <a class="curriculum-top-link" href="#references">Learning references ↓</a>
+                </div>
+
+                <div class="module-list">
+                    <details class="curriculum-module" id="module-1" open>
+                        <summary>
+                            <span class="module-step">01</span>
+                            <span class="module-heading">
+                                <span class="module-level">FOUNDATIONS · LESSONS 01–06</span>
+                                <span class="module-title">HTML foundations</span>
+                                <span class="module-description">Learn the basic parts of a webpage.</span>
+                            </span>
+                            <span class="module-count">6 lessons</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Page basics</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked">
+                                        <a class="lesson-item-link" href="lessons/what-html-is-for.html">
+                                            <span class="lesson-number">01</span>
+                                            <div><h3>What HTML is for</h3><p>HTML gives a page its structure. CSS styles it; JavaScript adds behavior.</p></div>
+                                            <span class="lesson-level">START</span>
+                                        </a>
+                                    </li>
+                                    <li class="lesson-item lesson-item-linked">
+                                        <a class="lesson-item-link" href="lessons/elements-tags-attributes.html">
+                                            <span class="lesson-number">02</span>
+                                            <div><h3>Elements, tags, and attributes</h3><p>See how HTML tags, elements, and attributes combine to describe page content.</p></div>
+                                            <span class="lesson-level">START</span>
+                                        </a>
+                                    </li>
+                                    <li class="lesson-item lesson-item-linked">
+                                        <a class="lesson-item-link" href="lessons/first-html-document.html">
+                                            <span class="lesson-number">03</span>
+                                            <div><h3>Your first HTML document</h3><p>Learn the doctype, page language, head, and body, then build a complete first page.</p></div>
+                                            <span class="lesson-level">START</span>
+                                        </a>
+                                    </li>
+                                </ol>
+                            </li>
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Write clear content</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked">
+                                        <a class="lesson-item-link" href="lessons/page-metadata.html">
+                                            <span class="lesson-number">04</span>
+                                            <div><h3>Page metadata that matters</h3><p>Set a useful title and description, choose UTF-8 encoding, and configure the page for different screen sizes.</p></div>
+                                            <span class="lesson-level">START</span>
+                                        </a>
+                                    </li>
+                                    <li class="lesson-item lesson-item-linked">
+                                        <a class="lesson-item-link" href="lessons/headings-and-paragraphs.html">
+                                            <span class="lesson-number">05</span>
+                                            <div><h3>Headings and paragraphs</h3><p>Organize content with a logical heading hierarchy and use paragraphs for related text.</p></div>
+                                            <span class="lesson-level">START</span>
+                                        </a>
+                                    </li>
+                                    <li class="lesson-item lesson-item-linked">
+                                        <a class="lesson-item-link" href="lessons/text-meaning-character-references.html">
+                                            <span class="lesson-number">06</span>
+                                            <div><h3>Text meaning and character references</h3><p>Use semantic text elements and display HTML-sensitive characters with named references.</p></div>
+                                            <span class="lesson-level">START</span>
+                                        </a>
+                                    </li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: a complete page structure</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;My profile&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, I'm Maya&lt;/h1&gt;
+    &lt;p&gt;I'm learning to build web pages.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Make a profile page with headings and a short list.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="module-2">
+                        <summary>
+                            <span class="module-step">02</span>
+                            <span class="module-heading">
+                                <span class="module-level">CORE SKILLS · LESSONS 07–12</span>
+                                <span class="module-title">Text, links, and page structure</span>
+                                <span class="module-description">Add text, links, and clear page sections.</span>
+                            </span>
+                            <span class="module-count">6 lessons</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Make content easy to scan</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/ordered-unordered-description-lists.html"><span class="lesson-number">07</span><div><h3>Ordered, unordered, and description lists</h3><p>Choose a numbered list, a bullet list, or a term list.</p></div><span class="lesson-level">CORE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/links-and-url-paths.html"><span class="lesson-number">08</span><div><h3>Links and URL paths</h3><p>Link to pages, page sections, email addresses, and phone numbers.</p></div><span class="lesson-level">CORE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/useful-link-text-and-safe-destinations.html"><span class="lesson-number">09</span><div><h3>Useful link text and safe destinations</h3><p>Write links that clearly tell people where they go.</p></div><span class="lesson-level">CORE</span></a></li>
+                                </ol>
+                            </li>
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Build page structure</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/navigation-and-landmarks.html"><span class="lesson-number">10</span><div><h3>Navigation and landmark elements</h3><p>Mark the header, navigation, main content, and footer.</p></div><span class="lesson-level">CORE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/articles-sections-and-side-content.html"><span class="lesson-number">11</span><div><h3>Articles, sections, and side content</h3><p>Choose a tag that matches the content. Give each section a heading.</p></div><span class="lesson-level">CORE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/generic-containers-and-valid-nesting.html"><span class="lesson-number">12</span><div><h3>Generic containers and valid nesting</h3><p>Use plain containers only when no meaningful tag fits. Nest tags correctly.</p></div><span class="lesson-level">CORE</span></a></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: navigation and page sections</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;nav aria-label="Primary"&gt;
+    &lt;a href="index.html"&gt;Home&lt;/a&gt;
+    &lt;a href="guides.html"&gt;Guides&lt;/a&gt;
+&lt;/nav&gt;
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h1&gt;HTML guide&lt;/h1&gt;
+        &lt;p&gt;Learn to structure a page.&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Link a few pages and organize their content.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="module-3">
+                        <summary>
+                            <span class="module-step">03</span>
+                            <span class="module-heading">
+                                <span class="module-level">CONTENT · LESSONS 13–18</span>
+                                <span class="module-title">Images, media, and data</span>
+                                <span class="module-description">Add pictures, audio, video, and tables.</span>
+                            </span>
+                            <span class="module-count">6 lessons</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Images and captions</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/images-and-alternative-text.html"><span class="lesson-number">13</span><div><h3>Images and alternative text</h3><p>Describe useful images. Use empty alt text for decoration.</p></div><span class="lesson-level">CORE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/captions-with-figure-and-figcaption.html"><span class="lesson-number">14</span><div><h3>Captions with figure and figcaption</h3><p>Add a caption to a picture or example.</p></div><span class="lesson-level">CORE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/responsive-images.html"><span class="lesson-number">15</span><div><h3>Responsive images</h3><p>Show the right picture on different screens.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                </ol>
+                            </li>
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Media and tables</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/audio-video-and-captions.html"><span class="lesson-number">16</span><div><h3>Audio, video, and captions</h3><p>Add playback controls and captions so more people can enjoy media.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/tables-for-tabular-data.html"><span class="lesson-number">17</span><div><h3>Tables for real tabular data</h3><p>Use tables for information arranged in rows and columns.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/accessible-table-relationships.html"><span class="lesson-number">18</span><div><h3>Accessible table relationships</h3><p>Label table headings so readers understand how cells connect.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: image, caption, and data table</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;figure&gt;
+    &lt;img src="garden.jpg" alt="Rows of vegetables in a garden"&gt;
+    &lt;figcaption&gt;The community garden in summer.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;table&gt;
+    &lt;caption&gt;Harvest schedule&lt;/caption&gt;
+    &lt;tr&gt;&lt;th scope="col"&gt;Day&lt;/th&gt;&lt;th scope="col"&gt;Crop&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Monday&lt;/td&gt;&lt;td&gt;Tomatoes&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Add a picture, caption, and simple data table.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="module-4">
+                        <summary>
+                            <span class="module-step">04</span>
+                            <span class="module-heading">
+                                <span class="module-level">INTERACTION · LESSONS 19–24</span>
+                                <span class="module-title">Forms that work for everyone</span>
+                                <span class="module-description">Build forms that are easy to fill in.</span>
+                            </span>
+                            <span class="module-count">6 lessons</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Set up your form</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/form-structure-and-submission.html"><span class="lesson-number">19</span><div><h3>Form structure and submission</h3><p>Choose where answers go and how they are sent.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/labels-and-grouped-controls.html"><span class="lesson-number">20</span><div><h3>Labels and grouped controls</h3><p>Give each field a label. Group related choices together.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/choosing-input-types.html"><span class="lesson-number">21</span><div><h3>Choosing input types</h3><p>Pick the right field, like email or date. Help phones show the right keyboard.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                </ol>
+                            </li>
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Help people complete it</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/selects-text-areas-and-buttons.html"><span class="lesson-number">22</span><div><h3>Selects, text areas, and buttons</h3><p>Add menus, text boxes, and buttons with clear labels.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/built-in-form-validation.html"><span class="lesson-number">23</span><div><h3>Built-in form validation</h3><p>Set simple rules, like required fields and allowed ranges.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/form-instructions-errors-and-server-checks.html"><span class="lesson-number">24</span><div><h3>Instructions, errors, and server checks</h3><p>Show helpful errors. Check answers on the server too.</p></div><span class="lesson-level">INTERMEDIATE</span></a></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: a labeled and validated form</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;form action="/register" method="post"&gt;
+    &lt;label for="email"&gt;Email address&lt;/label&gt;
+    &lt;input id="email" name="email" type="email" required&gt;
+    &lt;button type="submit"&gt;Register&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Make an event form. Test it without a mouse.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="module-5">
+                        <summary>
+                            <span class="module-step">05</span>
+                            <span class="module-heading">
+                                <span class="module-level">ADVANCED · LESSONS 25–30</span>
+                                <span class="module-title">Modern and advanced HTML</span>
+                                <span class="module-description">Explore helpful browser features and page-speed tips.</span>
+                            </span>
+                            <span class="module-count">6 lessons</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Useful browser features</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/native-interactive-elements.html"><span class="lesson-number">25</span><div><h3>Native interactive elements</h3><p>Use built-in show-and-hide panels. Learn when a dialog needs code.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/progress-meter-and-output.html"><span class="lesson-number">26</span><div><h3>Progress, meter, and output</h3><p>Use the right tag for progress bars, gauges, and results.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/templates-and-custom-data.html"><span class="lesson-number">27</span><div><h3>Templates and custom data</h3><p>Learn how templates and custom data work with JavaScript.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                </ol>
+                            </li>
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Embed and optimize</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/embedding-external-content-safely.html"><span class="lesson-number">28</span><div><h3>Embedding external content safely</h3><p>Embed other sites carefully and limit what a frame can do.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/language-direction-and-localization.html"><span class="lesson-number">29</span><div><h3>Language, direction, and localization</h3><p>Set the language and reading direction for each part of a page.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/loading-and-performance-hints.html"><span class="lesson-number">30</span><div><h3>Loading and performance hints</h3><p>Load images and scripts at the right time to keep pages fast.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: native disclosure and media</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;details&gt;
+    &lt;summary&gt;How does this work?&lt;/summary&gt;
+    &lt;p&gt;The browser provides the disclosure interaction.&lt;/p&gt;
+&lt;/details&gt;
+&lt;video controls width="640"&gt;
+    &lt;source src="lesson.mp4" type="video/mp4"&gt;
+    Your browser does not support embedded video.
+&lt;/video&gt;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Add a show-and-hide panel and a video.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="module-6">
+                        <summary>
+                            <span class="module-step">06</span>
+                            <span class="module-heading">
+                                <span class="module-level">PROFESSIONAL PRACTICE · LESSONS 31–36</span>
+                                <span class="module-title">Accessibility, quality, and projects</span>
+                                <span class="module-description">Check your work and build a small website.</span>
+                            </span>
+                            <span class="module-count">6 lessons</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Make pages accessible and valid</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/accessible-html-by-default.html"><span class="lesson-number">31</span><div><h3>Accessible HTML by default</h3><p>Use built-in tags first. Add ARIA only when needed.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/html-untrusted-input-and-security.html"><span class="lesson-number">32</span><div><h3>HTML, untrusted input, and security</h3><p>HTML does not make user input safe. Check it on the server.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/validate-and-debug-documents.html"><span class="lesson-number">33</span><div><h3>Validate and debug documents</h3><p>Use browser tools and an HTML checker to find mistakes.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/run-an-accessibility-review.html"><span class="lesson-number">34</span><div><h3>Run an accessibility review</h3><p>Check headings, labels, images, captions, and keyboard use.</p></div><span class="lesson-level">ADVANCED</span></a></li>
+                                </ol>
+                            </li>
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Build projects</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/project-publish-a-useful-article.html"><span class="lesson-number">35</span><div><h3>Project: publish a useful article</h3><p>Build an article with images, links, and a table when needed.</p></div><span class="lesson-level">PROJECT</span></a></li>
+                                    <li class="lesson-item lesson-item-linked"><a class="lesson-item-link" href="lessons/capstone-small-resource-site.html"><span class="lesson-number">36</span><div><h3>Capstone: build a small resource site</h3><p>Build a small website that combines what you have learned.</p></div><span class="lesson-level">CAPSTONE</span></a></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: accessible article structure</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;main&gt;
+    &lt;article&gt;
+        &lt;h1&gt;A useful guide&lt;/h1&gt;
+        &lt;p&gt;A clear introduction to the topic.&lt;/p&gt;
+        &lt;a href="sources.html"&gt;View the source list&lt;/a&gt;
+    &lt;/article&gt;
+&lt;/main&gt;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Build a small website and check it with an HTML validator.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="module-7">
+                        <summary>
+                            <span class="module-step">07</span>
+                            <span class="module-heading">
+                                <span class="module-level">HTML COVERAGE · ADDITIONAL TOPICS</span>
+                                <span class="module-title">HTML reference and browser topics</span>
+                                <span class="module-description">Fill the remaining HTML fundamentals, graphics, characters, and reference skills.</span>
+                            </span>
+                            <span class="module-count">Reference track</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Formatting and page basics</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">A1</span><div><h3>HTML styles, formatting, quotations, and comments</h3><p>Use semantic elements to format important text and quotations; use comments to explain source code without showing it in the page. CSS should control visual appearance instead of deprecated HTML styling attributes.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A2</span><div><h3>HTML colors and color systems</h3><p>Name colors or use RGB, RGBA, hexadecimal, HSL, and modern format variants. Choose a format that makes the value clear, and pair text with a background that meets contrast requirements.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A3</span><div><h3>Block, inline, div, classes, and ids</h3><p>Block elements begin a layout region, while inline elements flow inside surrounding text. Use semantic elements first; add <code>class</code> for reusable groups and <code>id</code> only for one unique document target.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A4</span><div><h3>Buttons, HTML JavaScript, and file paths</h3><p>Use <code>button</code> for actions and <code>a</code> for navigation. Relative paths begin from the current file, while absolute URLs include a full web address; scripts should enhance a working page rather than replace native behavior.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A5</span><div><h3>Image maps, background images, and page layout</h3><p>Image maps connect clickable areas to destinations, but their alternatives must remain accessible and usable without precise pointer control. CSS backgrounds should be decorative unless their content is also represented as real text or a meaningful image.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A6</span><div><h3>HTML style guide and authoring quality</h3><p>Write consistent indentation, lowercase element names, quoted attribute values, and meaningful names. Avoid duplicate ids, invalid nesting, unnecessary wrappers, and markup that exists only to describe a CSS class.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Special characters and graphics</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">A7</span><div><h3>Entities, symbols, emojis, charsets, and URL encoding</h3><p>Character references represent reserved or unavailable characters safely in HTML. UTF-8 supports international text and emoji; URL encoding converts characters into a browser-safe address representation and must not replace output encoding.</p></div><span class="lesson-level">REFERENCE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A8</span><div><h3>HTML vs. XHTML</h3><p>HTML is a forgiving document language with optional features based on browser parsing. XHTML follows XML rules and requires well-formed syntax, but serving HTML-style data as XHTML can affect parsing and browser support.</p></div><span class="lesson-level">REFERENCE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A9</span><div><h3>Canvas and SVG</h3><p><code>canvas</code> draws pixels through JavaScript and works well for dynamic rendering, while SVG provides accessible DOM elements and scales as vector graphics. Both need text alternatives or neighboring explanations for important visual meaning.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A10</span><div><h3>YouTube, favicons, and computer code</h3><p>Use <code>iframe</code> for an embedded provider with a title and appropriate permissions. A favicon identifies the site in browser UI, while <code>code</code>, <code>kbd</code>, <code>samp</code>, and <code>pre</code> identify technical text with the right meaning.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A11</span><div><h3>Advanced table structure and form attributes</h3><p>Column groups organize complex table columns, and <code>rowspan</code> or <code>colspan</code> extends a header or data cell across neighboring cells. Form controls can belong to a form with <code>form</code>, and submission controls can use attributes such as <code>formaction</code> carefully.</p></div><span class="lesson-level">REFERENCE</span></li>
+                                </ol>
+                            </li>
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">HTML browser APIs</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">A12</span><div><h3>Web APIs overview</h3><p>Browser APIs expose capabilities through JavaScript, including page navigation, network access, storage, and device features. Check feature support, obtain permission where required, handle rejection and unavailable features, and provide a usable fallback.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A13</span><div><h3>Geolocation, drag and drop, and popovers</h3><p>Geolocation needs a secure context and explicit user permission. Native drag and drop should supplement, not replace, keyboard actions; popovers provide non-modal UI but need a clear trigger and accessible relationship.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">A14</span><div><h3>Web storage, workers, and server-sent events</h3><p>Use storage for non-sensitive client data and never treat it as a security boundary. Workers run JavaScript outside the UI thread, while server-sent events stream text updates over HTTP when a one-way live connection is suitable.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: semantic text and character references</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;p&gt;&lt;strong&gt;Tip:&lt;/strong&gt; use &amp;lt;p&amp;gt; for a paragraph.&lt;/p&gt;
+&lt;blockquote&gt;
+    &lt;p&gt;Good markup explains the content.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;!-- Explain complicated source code with a short comment. --&gt;</code></pre>
+                            <h3 class="lesson-subsection-title">Example: Canvas fallback and SVG</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;canvas id="chart" width="600" height="300"&gt;
+    A sales chart from January to June.
+&lt;/canvas&gt;
+
+&lt;svg width="80" height="80" role="img" aria-label="Circle icon"&gt;
+    &lt;circle cx="40" cy="40" r="30" fill="#1f8a70"&gt;&lt;/circle&gt;
+&lt;/svg&gt;</code></pre>
+                            <h3 class="lesson-subsection-title">Example: permission-aware browser API</h3>
+                            <pre class="lesson-code-block" data-language="javascript"><code>if (!("geolocation" in navigator)) {
+    document.querySelector("#location").textContent = "Location is unavailable.";
+} else {
+    navigator.geolocation.getCurrentPosition(
+        position =&gt; {
+            document.querySelector("#location").textContent =
+                `Latitude: ${position.coords.latitude}`;
+        },
+        () =&gt; {
+            document.querySelector("#location").textContent =
+                "Location permission was not granted.";
+        }
+    );
+}</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Reference skill:</strong> Find HTML tags, attributes, events, browser support, and validation guidance quickly.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="css">
+                        <summary>
+                            <span class="module-step">08</span>
+                            <span class="module-heading">
+                                <span class="module-level">CSS TOPIC OUTLINE · FOUNDATIONS TO ADVANCED</span>
+                                <span class="module-title">CSS: style and layout</span>
+                                <span class="module-description">Learn selectors, the box model, typography, effects, Flexbox, Grid, and responsive design.</span>
+                            </span>
+                            <span class="module-count">15 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">CSS foundations</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">C01</span><div><h3>CSS introduction, syntax, selectors, comments, and errors</h3><p>Connect stylesheets and target elements with rules, grouping, comments, and clear diagnostics.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C02</span><div><h3>Colors and backgrounds</h3><p>Use color formats, images, repeat modes, attachments, gradients, and shorthand.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C03</span><div><h3>The box model</h3><p>Combine borders, margins, padding, height, width, outline, and box sizing.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C04</span><div><h3>Text, fonts, and icons</h3><p>Set typefaces, sizes, spacing, shadows, local fonts, web fonts, icons, and fallbacks.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                            </ol></li>
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Layout and selectors</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">C05</span><div><h3>Links, lists, and tables</h3><p>Style interactive links, list markers, table borders, alignment, and responsive data.</p></div><span class="lesson-level">CORE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C06</span><div><h3>Display and positioning</h3><p>Control display, visibility, max-width, static and positioned elements, offsets, z-index, overflow, floats, and alignment.</p></div><span class="lesson-level">CORE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C07</span><div><h3>Combinators, pseudo-classes, and pseudo-elements</h3><p>Select relationships and states, then add generated or decorative content.</p></div><span class="lesson-level">CORE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C08</span><div><h3>Components and interface patterns</h3><p>Build opacity effects, navigation bars, dropdowns, galleries, sprites, counters, styled forms, buttons, pagination, and multi-column layouts.</p></div><span class="lesson-level">CORE</span></li>
+                            </ol></li>
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Advanced CSS</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">C09</span><div><h3>Cascade and maintainable CSS</h3><p>Understand units, inheritance, specificity, <code>!important</code>, math functions, optimization, and accessibility.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C10</span><div><h3>Effects, transforms, transitions, and animation</h3><p>Style images with filters, object-fit, object-position, shapes, and masks; use rounded corners, shadows, gradients, 2D/3D transforms, transitions, keyframes, tooltips, and interface controls.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C11</span><div><h3>Variables, functions, media queries, and custom properties</h3><p>Create reusable values with var() and @property, use CSS functions and media queries, and apply custom properties alongside JavaScript and responsive rules.</p></div><span class="lesson-level">ADVANCED</span></li>
+                            </ol></li>
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Modern layout systems</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">C12</span><div><h3>Flexbox</h3><p>Control flex containers and items, direction, wrapping, alignment, and responsive rows.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C13</span><div><h3>Grid</h3><p>Build grid containers and items with tracks, gaps, alignment, named areas, ordering, 12-column patterns, and feature support checks.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C14</span><div><h3>Responsive web design</h3><p>Combine the viewport, media queries, fluid grids, responsive images, videos, frameworks, and templates.</p></div><span class="lesson-level">PROJECT</span></li>
+                                <li class="lesson-item"><span class="lesson-number">C15</span><div><h3>CSS project practice</h3><p>Build a responsive website and practice templates, editors, quizzes, challenges, properties, selectors, units, and browser support references.</p></div><span class="lesson-level">PROJECT</span></li>
+                            </ol></li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: responsive card layout</h3>
+                            <pre class="lesson-code-block" data-language="css"><code>.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    padding: 1.25rem;
+    border: 1px solid #d6ded9;
+    border-radius: 0.75rem;
+}
+
+@media (max-width: 480px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}</code></pre>
+                        </div>
+                        <p class="module-project"><strong>CSS capstone:</strong> Build a responsive website with Flexbox or Grid, reusable variables, animations, and accessible states.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="javascript">
+                        <summary>
+                            <span class="module-step">09</span>
+                            <span class="module-heading">
+                                <span class="module-level">JAVASCRIPT TOPIC OUTLINE · BASICS TO ADVANCED</span>
+                                <span class="module-title">JavaScript: logic and interaction</span>
+                                <span class="module-description">Learn variables, data, operators, functions, objects, DOM events, APIs, async code, and modules.</span>
+                            </span>
+                            <span class="module-count">26 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Language fundamentals</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">J01</span><div><h3>JavaScript introduction and syntax</h3><p>Place scripts, display output, and write statements, comments, variables, <code>let</code>, <code>const</code>, and data types. Read the <a href="lessons/variables.html">variables lesson</a> and <a href="lessons/data-types.html">data types lesson</a>.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J02</span><div><h3>Operators, conditions, and control flow</h3><p>Use arithmetic, assignment, comparison, logical operators, if statements, ternary expressions, switch, and booleans.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J03</span><div><h3>Loops and iteration</h3><p>Repeat work with for and while loops, iterables, iterators, generators, break, and continue.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                            </ol></li>
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Data and functions</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">J04</span><div><h3>Strings and numbers</h3><p>Format text, search strings, use templates, number methods and properties, conversion, BigInt, and bitwise operations.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J05</span><div><h3>Functions and timers</h3><p>Define functions, parameters, returns, expressions, arrow functions, invocation, and scheduled timers. Review the <a href="lessons/functions.html">functions lesson</a> for a guided example.</p></div><span class="lesson-level">CORE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J06</span><div><h3>Objects and scope</h3><p>Manage properties, methods, <code>this</code>, constructors, code blocks, hoisting, strict mode, and scope.</p></div><span class="lesson-level">CORE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J07</span><div><h3>Dates, arrays, sets, and maps</h3><p>Format and update dates; construct, search, sort, iterate, and choose arrays, sets, maps, and weak collections appropriately.</p></div><span class="lesson-level">CORE</span></li>
+                            </ol></li>
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Browser and DOM</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">J08</span><div><h3>Math and regular expressions</h3><p>Use Math methods and random values; create RegExp patterns, flags, groups, and assertions.</p></div><span class="lesson-level">INTERMEDIATE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J09</span><div><h3>Data types and conversion</h3><p>Understand primitives, symbols, objects, coercion, conversion, destructuring, and type checks.</p></div><span class="lesson-level">INTERMEDIATE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J10</span><div><h3>Errors and debugging</h3><p>Handle errors, inspect logs and breakpoints, and debug browser and asynchronous failures.</p></div><span class="lesson-level">INTERMEDIATE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J11</span><div><h3>DOM selection, changes, and navigation</h3><p>Select elements, update content and styles, navigate nodes, and work with collections.</p></div><span class="lesson-level">CORE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J12</span><div><h3>DOM events</h3><p>Handle mouse, keyboard, load, and form events with listeners, bubbling, and keyboard-safe behavior.</p></div><span class="lesson-level">CORE</span></li>
+                            </ol></li>
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Modern JavaScript and APIs</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">J13</span><div><h3>Window and browser APIs</h3><p>Work with window, screen, location, history, navigator, alerts, cookies, geolocation, storage, and validation.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J14</span><div><h3>Fetch, JSON, and Web APIs</h3><p>Request data, parse and stringify JSON, handle responses, and use pointer, worker, and browser APIs.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J15</span><div><h3>Temporal and modern date handling</h3><p>Understand Temporal values, durations, arithmetic, zones, formatting, and migration from Date.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J16</span><div><h3>Advanced functions and closures</h3><p>Use callbacks, call, apply, bind, IIFE, closures, and function references.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J17</span><div><h3>Object protection and prototypes</h3><p>Manage object properties, getters, setters, prototypes, protection, and inheritance.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J18</span><div><h3>Classes and inheritance</h3><p>Define classes, constructors, methods, static members, and subclasses.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J19</span><div><h3>Asynchronous JavaScript</h3><p>Use callbacks, promises, async/await, parallel work, the event loop, abort control, workers, and Fetch.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J20</span><div><h3>Modules and metaprogramming</h3><p>Import and export modules, use namespaces and dynamic imports, Reflect, and Proxy.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J21</span><div><h3>Typed arrays and graphics</h3><p>Process binary data with typed arrays, ArrayBuffers, DataViews, and Atomics; draw with Canvas, Plotly, Chart.js, Google Charts, and D3.</p></div><span class="lesson-level">ADVANCED</span></li>
+                            </ol></li>
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Practice and professional JavaScript</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">J22</span><div><h3>JavaScript style, best practices, references, and performance</h3><p>Avoid common mistakes, optimize work, and use language references for statements, keywords, operators, and precedence.</p></div><span class="lesson-level">PROFESSIONAL</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J23</span><div><h3>JavaScript projects</h3><p>Build a counter, event listener demo, to-do list, modal, and form validation feature.</p></div><span class="lesson-level">PROJECT</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J24</span><div><h3>JavaScript versions and history</h3><p>Review modern releases and understand ES5, ES6, older environments, and browser compatibility.</p></div><span class="lesson-level">REFERENCE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J25</span><div><h3>Progressive enhancement</h3><p>Build HTML-first pages that continue to work when CSS or JavaScript cannot run.</p></div><span class="lesson-level">ADVANCED</span></li>
+                                <li class="lesson-item"><span class="lesson-number">J26</span><div><h3>AJAX, jQuery, and legacy JSONP</h3><p>Recognize older request patterns, read legacy code, and know when modern Fetch and native DOM APIs are preferable.</p></div><span class="lesson-level">LEGACY</span></li>
+                            </ol></li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: state, events, and DOM updates</h3>
+                            <pre class="lesson-code-block" data-language="javascript"><code>const button = document.querySelector("#save");
+const status = document.querySelector("#status");
+let savedCount = 0;
+
+button.addEventListener("click", () =&gt; {
+    savedCount += 1;
+    status.textContent = `${savedCount} item(s) saved`;
+});</code></pre>
+                            <h3 class="lesson-subsection-title">Example: fetch and handle a response</h3>
+                            <pre class="lesson-code-block" data-language="javascript"><code>async function loadCourses() {
+    try {
+        const response = await fetch("/api/courses");
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return await response.json();
+    } catch (error) {
+        console.error("Could not load courses.", error);
+        return [];
+    }
+}</code></pre>
+                        </div>
+                        <p class="module-project"><strong>JavaScript capstone:</strong> Build a complete interactive application using the DOM, events, API data, async code, modules, and accessibility.</p>
+                    </details>
+
+                    <details class="curriculum-module" id="module-10">
+                        <summary>
+                            <span class="module-step">10</span>
+                            <span class="module-heading">
+                                <span class="module-level">PRACTICE CENTER · LEARNING TOOLS</span>
+                                <span class="module-title">Practice, references, and career tracks</span>
+                                <span class="module-description">Use editors, exercises, challenges, projects, study plans, references, and interview preparation.</span>
+                            </span>
+                            <span class="module-count">Learning library</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Practice tools</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">P1</span><div><h3>Try it Yourself playground</h3><p>Edit HTML, CSS, and JavaScript in isolation and run the result safely.</p></div><span class="lesson-level">PRACTICE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P2</span><div><h3>Exercises and code challenges</h3><p>Solve guided problems and compare solutions across HTML, CSS, and JavaScript.</p></div><span class="lesson-level">PRACTICE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P3</span><div><h3>Quizzes, study plans, and syllabuses</h3><p>Review knowledge, organize topics, and track learning progress.</p></div><span class="lesson-level">PRACTICE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P4</span><div><h3>References, examples, and learning media</h3><p>Look up tags, attributes, global attributes, events, properties, selectors, methods, units, and browser support; learn with examples and videos.</p></div><span class="lesson-level">REFERENCE</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P5</span><div><h3>Projects, interview preparation, and certificates</h3><p>Apply skills in projects, prepare for interviews, and explore certificates where available.</p></div><span class="lesson-level">CAREER</span></li>
+                            </ol></li>
+                            <li class="lesson-subsection"><h3 class="lesson-subsection-title">Additional modern learning tracks</h3><ol class="lesson-subsection-list">
+                                <li class="lesson-item"><span class="lesson-number">P6</span><div><h3>Programming and scripting languages</h3><p>Python, Java, C, C++, C#, PHP, R, Go, Kotlin, Swift, Rust, TypeScript, Bash, and introductory programming.</p></div><span class="lesson-level">CATALOG</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P7</span><div><h3>Frameworks and server development</h3><p>React, Angular, AngularJS, Vue, Node.js, Django, jQuery, Sass, W3.CSS, Bootstrap 3/4/5, ASP, and How To guides.</p></div><span class="lesson-level">CATALOG</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P8</span><div><h3>Databases, data formats, and productivity</h3><p>SQL, MySQL, PostgreSQL, MongoDB, data structures and algorithms, Excel, Google Sheets, XML, and JSON.</p></div><span class="lesson-level">CATALOG</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P9</span><div><h3>AI, data science, and mathematics</h3><p>AI, generative AI, data science, machine learning, NumPy, Pandas, SciPy, Matplotlib, statistics, and math.</p></div><span class="lesson-level">CATALOG</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P10</span><div><h3>Cloud, tools, graphics, and accessibility</h3><p>AWS, cybersecurity, Git, tools, responsive design, colors, icons, SVG, Canvas, graphics, AJAX, AppML, W3.JS, UTF-8, emojis, and accessibility.</p></div><span class="lesson-level">CATALOG</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P11</span><div><h3>Devices and interactive learning resources</h3><p>Raspberry Pi, typing practice, coding games, code editors, web templates, hosted workspaces, and newsletters.</p></div><span class="lesson-level">CATALOG</span></li>
+                                <li class="lesson-item"><span class="lesson-number">P12</span><div><h3>Historical technology topics</h3><p>Some catalogs retain legacy subjects such as older chatbot generations. Treat them as historical references rather than current core courses.</p></div><span class="lesson-level">REFERENCE</span></li>
+                            </ol></li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: turn a topic into a practice task</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;section aria-labelledby="practice-title"&gt;
+    &lt;h2 id="practice-title"&gt;Practice: profile page&lt;/h2&gt;
+    &lt;p&gt;Build a page with a heading, image, and short list.&lt;/p&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Check the image alternative text.&lt;/li&gt;
+        &lt;li&gt;Validate the page structure.&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/section&gt;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Choose one topic, build a small project, and use a reference to check your work.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="curriculum-section" id="more-tutorials" aria-labelledby="more-tutorials-title">
+            <div class="container curriculum-container">
+                <div class="curriculum-section-heading">
+                    <div>
+                        <span class="section-label">MORE LEARNING PATHS</span>
+                        <h2 id="more-tutorials-title">Explore other coding topics</h2>
+                        <p>Continue learning through these topic-by-topic roadmaps. Each outline includes practice and a trusted external guide.</p>
+                    </div>
+                </div>
+
+                <div class="module-list">
+                    <details class="curriculum-module" id="python">
+                        <summary>
+                            <span class="module-step">11</span>
+                            <span class="module-heading">
+                                <span class="module-level">PROGRAMMING · BEGINNER+</span>
+                                <span class="module-title">Python foundations</span>
+                                <span class="module-description">Learn a general-purpose language for scripting, automation, data work, and web services.</span>
+                            </span>
+                            <span class="module-count">4 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Core language skills</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">PY01</span><div><h3>Syntax, values, and variables</h3><p>Python uses indentation to group statements, and variables receive values with <code>=</code>. Work with numbers, strings, booleans, and expressions, and use readable names to make code easier to follow.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">PY02</span><div><h3>Conditions and loops</h3><p>Use <code>if</code>, <code>elif</code>, and <code>else</code> to choose a path. Use <code>for</code> to visit items in a collection and <code>while</code> when repetition depends on a condition; make sure each loop can finish.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">PY03</span><div><h3>Functions and collections</h3><p>Define functions with <code>def</code>, pass inputs as parameters, and return results for reuse. Choose lists for ordered values, dictionaries for key-value lookups, and sets when each value should be unique.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">PY04</span><div><h3>Files, errors, and packages</h3><p>Use <code>with open(...)</code> to work with files and handle expected failures with specific exception types. Organize code into modules, install dependencies in a virtual environment, and keep project requirements documented.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: calculate an average</h3>
+                            <pre class="lesson-code-block" data-language="python"><code>scores = [82, 91, 77]
+average = sum(scores) / len(scores)
+print(f"Average score: {average:.1f}")</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Write a command-line quiz that checks answers and reports a score. <strong>Guide:</strong> <a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener noreferrer">Python official tutorial ↗</a></p>
+                    </details>
+
+                    <details class="curriculum-module" id="sql">
+                        <summary>
+                            <span class="module-step">12</span>
+                            <span class="module-heading">
+                                <span class="module-level">DATABASES · BEGINNER</span>
+                                <span class="module-title">SQL and relational data</span>
+                                <span class="module-description">Retrieve and update structured data stored in relational database tables.</span>
+                            </span>
+                            <span class="module-count">4 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Query and manage data</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">SQL01</span><div><h3>Tables, rows, and keys</h3><p>A table stores records in rows and describes each field with a column and data type. Primary keys identify rows; foreign keys connect related tables while constraints protect data quality.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">SQL02</span><div><h3>Select and filter results</h3><p>Choose columns with <code>SELECT</code>, filter rows with <code>WHERE</code>, and sort results with <code>ORDER BY</code>. Limit output while exploring data, and select only the fields your feature needs.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">SQL03</span><div><h3>Join and summarize data</h3><p>Use joins to combine rows through related keys, and check whether each relationship can produce duplicate results. Group records with <code>GROUP BY</code> and summarize them with functions such as <code>COUNT</code>, <code>AVG</code>, and <code>SUM</code>.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">SQL04</span><div><h3>Change data safely</h3><p>Use <code>INSERT</code>, <code>UPDATE</code>, and <code>DELETE</code> with a precise condition, then use transactions when several changes must succeed together. In applications, pass user values through parameterized queries instead of joining them into SQL text.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: filter and sort records</h3>
+                            <pre class="lesson-code-block" data-language="sql"><code>SELECT title, author, rating
+FROM books
+WHERE rating &gt;= 4
+ORDER BY rating DESC;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Create a small book list and query it by author, year, and rating. <strong>Guide:</strong> <a href="https://sqlbolt.com/" target="_blank" rel="noopener noreferrer">Interactive SQL lessons ↗</a></p>
+                    </details>
+
+                    <details class="curriculum-module" id="git">
+                        <summary>
+                            <span class="module-step">13</span>
+                            <span class="module-heading">
+                                <span class="module-level">DEVELOPER TOOLS · BEGINNER</span>
+                                <span class="module-title">Git and version control</span>
+                                <span class="module-description">Record changes, experiment with branches, and collaborate on code.</span>
+                            </span>
+                            <span class="module-count">4 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Track and share work</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">GIT01</span><div><h3>Repositories and working trees</h3><p>A repository stores project history; the working tree is your current set of files. Git compares it with the staging area, where you choose which changes belong in the next snapshot.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">GIT02</span><div><h3>Status, staging, and commits</h3><p>Run <code>git status</code> before committing to review changed and untracked files. Stage only related changes, then write a short commit message that explains the result.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">GIT03</span><div><h3>Branches and merges</h3><p>Branches let you isolate work without changing the main line of development. Merge a finished branch and resolve conflicts by reviewing both edits, then test the combined result before committing.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">GIT04</span><div><h3>Remotes and project history</h3><p>Remotes point to shared repositories; fetch to review new commits and push your work when ready. Read history and diffs before undoing changes, and use ignore rules for generated files rather than committing them.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: save a change in Git</h3>
+                            <pre class="lesson-code-block" data-language="git"><code>git status
+git add index.html
+git commit -m "Add page structure"
+git log --oneline</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Track a small project, create a feature branch, and merge it back. <strong>Guide:</strong> <a href="https://git-scm.com/book/en/v2" target="_blank" rel="noopener noreferrer">Pro Git book ↗</a></p>
+                    </details>
+
+                    <details class="curriculum-module" id="react">
+                        <summary>
+                            <span class="module-step">14</span>
+                            <span class="module-heading">
+                                <span class="module-level">UI LIBRARY · INTERMEDIATE</span>
+                                <span class="module-title">React components and state</span>
+                                <span class="module-description">Build interfaces from reusable components that respond to data and user actions.</span>
+                            </span>
+                            <span class="module-count">4 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Build interactive interfaces</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">RE01</span><div><h3>Components and JSX</h3><p>Components are reusable functions that return interface elements, and JSX lets you write a readable description of that interface. Keep each component focused and use JavaScript expressions inside braces for dynamic values.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">RE02</span><div><h3>Props and lists</h3><p>Props pass information from a parent component to a child and should be treated as read-only. Map collections into elements and give each item a stable key so React can track updates correctly.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">RE03</span><div><h3>State, events, and forms</h3><p>State represents data that can change and causes a component to render again when updated. Event handlers respond to actions; controlled form fields keep their displayed values synchronized with state.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">RE04</span><div><h3>Hooks, effects, and quality</h3><p>Hooks such as <code>useState</code> and <code>useEffect</code> add state and synchronize with external systems; effects need accurate dependencies and cleanup where required. Check keyboard operation, labels, and component behavior as you build.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: compose reusable components</h3>
+                            <pre class="lesson-code-block" data-language="react"><code>function Greeting({ name }) {
+    return &lt;h1&gt;Hello, {name}!&lt;/h1&gt;;
+}
+
+export default function App() {
+    return &lt;Greeting name="Ada" /&gt;;
+}</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Build a searchable list with a filter control and an empty state. <strong>Guide:</strong> <a href="https://react.dev/learn" target="_blank" rel="noopener noreferrer">React Learn ↗</a></p>
+                    </details>
+
+                    <details class="curriculum-module" id="typescript">
+                        <summary>
+                            <span class="module-step">15</span>
+                            <span class="module-heading">
+                                <span class="module-level">JAVASCRIPT TOOLING · INTERMEDIATE</span>
+                                <span class="module-title">TypeScript types and tooling</span>
+                                <span class="module-description">Add static types to JavaScript and catch many mistakes before code runs.</span>
+                            </span>
+                            <span class="module-count">4 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Describe and check data</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">TS01</span><div><h3>Inference and annotations</h3><p>TypeScript often infers a value's type from its initial assignment, so annotations are most useful at clear boundaries such as function inputs and outputs. Types help editors and the compiler catch mismatches before the code runs.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">TS02</span><div><h3>Objects and collections</h3><p>Describe object shapes with type aliases or interfaces, and use arrays to represent collections of a known type. Optional properties model data that may be absent and should be checked before use.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">TS03</span><div><h3>Unions and narrowing</h3><p>Union types represent a value that can have more than one shape or state. Use checks such as <code>typeof</code>, property tests, or a shared discriminant to narrow the value before accessing state-specific fields.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">TS04</span><div><h3>Generics and the compiler</h3><p>Generics let a function or type preserve information about the values it receives instead of falling back to broad types. Enable strict compiler checks, understand the build configuration, and add types gradually when migrating JavaScript.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: describe data with types</h3>
+                            <pre class="lesson-code-block" data-language="typescript"><code>type Product = {
+    name: string;
+    price: number;
+};
+
+function formatPrice(product: Product): string {
+    return `${product.name}: $${product.price.toFixed(2)}`;
+}</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Add types to a function that filters and sorts a list of products. <strong>Guide:</strong> <a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener noreferrer">TypeScript Handbook ↗</a></p>
+                    </details>
+
+                    <details class="curriculum-module" id="nodejs">
+                        <summary>
+                            <span class="module-step">16</span>
+                            <span class="module-heading">
+                                <span class="module-level">SERVER-SIDE JAVASCRIPT · INTERMEDIATE</span>
+                                <span class="module-title">Node.js server foundations</span>
+                                <span class="module-description">Run JavaScript outside the browser and learn how server-side programs handle requests.</span>
+                            </span>
+                            <span class="module-count">4 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Run JavaScript on a server</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">ND01</span><div><h3>Runtime, modules, and npm</h3><p>Node.js provides JavaScript APIs for files, networking, and processes outside the browser. Organize code into modules, use npm scripts for repeatable tasks, and commit the lockfile so installs use consistent dependency versions.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">ND02</span><div><h3>Async work and errors</h3><p>Promises represent work that completes later, and <code>async</code>/<code>await</code> make that flow easier to read. Handle expected failures with clear error paths and avoid leaving rejected promises unobserved.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">ND03</span><div><h3>Files and configuration</h3><p>Use the file-system APIs for explicit file operations and read configuration from the environment when appropriate. Keep secrets out of source control, validate required settings at startup, and handle missing files or values visibly.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">ND04</span><div><h3>HTTP request and response basics</h3><p>A server receives a request and returns a status, headers, and body; route logic decides which response to send. Validate incoming data, choose accurate status codes, and keep errors from exposing internal details.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: create a small HTTP server</h3>
+                            <pre class="lesson-code-block" data-language="nodejs"><code>const { createServer } = require("node:http");
+
+const server = createServer((request, response) =&gt; {
+    response.writeHead(200, { "content-type": "text/plain" });
+    response.end("Server is ready");
+});
+
+server.listen(3000);</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Create a small server that returns a health-check response. <strong>Guide:</strong> <a href="https://nodejs.org/en/learn/getting-started/introduction-to-nodejs" target="_blank" rel="noopener noreferrer">Node.js introduction ↗</a></p>
+                    </details>
+
+                    <details class="curriculum-module" id="web-security">
+                        <summary>
+                            <span class="module-step">17</span>
+                            <span class="module-heading">
+                                <span class="module-level">SAFER DEVELOPMENT · INTERMEDIATE</span>
+                                <span class="module-title">Web security essentials</span>
+                                <span class="module-description">Use defensive design and safe defaults throughout the development process.</span>
+                            </span>
+                            <span class="module-count">4 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Build safer web features</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">SEC01</span><div><h3>Validate input and encode output</h3><p>Validate input against expected rules at the application boundary, while remembering that validation does not make arbitrary text safe to display. Encode output for its destination, and use text-only DOM APIs for untrusted text instead of treating it as markup.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">SEC02</span><div><h3>Protect data access</h3><p>Use parameterized database queries so data values are not interpreted as query syntax. Apply least privilege to database accounts and application features, and avoid returning records the current user is not allowed to see.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">SEC03</span><div><h3>Identity and secure transport</h3><p>Authentication verifies identity; authorization decides what that identity may do. Use HTTPS, protect session cookies with appropriate security settings, and check access on the server for every protected action.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">SEC04</span><div><h3>Maintain safer dependencies and settings</h3><p>Update dependencies and review changes before adding packages, keeping a record of the versions your project uses. Store credentials outside source code and configure browser security policies to limit unintended resource and script behavior.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: display text without interpreting it as HTML</h3>
+                            <pre class="lesson-code-block" data-language="javascript"><code>const heading = document.querySelector("#greeting");
+const visitorName = "&lt;strong&gt;Ada&lt;/strong&gt;";
+
+heading.textContent = `Hello, ${visitorName}`;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Review a form and document how its input is validated, stored, and displayed safely. <strong>Guide:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/Security" target="_blank" rel="noopener noreferrer">MDN web security guide ↗</a></p>
+                    </details>
+
+                    <details class="curriculum-module" id="publishing">
+                        <summary>
+                            <span class="module-step">18</span>
+                            <span class="module-heading">
+                                <span class="module-level">DEPLOYMENT · BEGINNER</span>
+                                <span class="module-title">Publish and maintain a website</span>
+                                <span class="module-description">Make a project available online and learn the basics of maintaining the live site.</span>
+                            </span>
+                            <span class="module-count">4 learning units</span>
+                            <span class="module-chevron" aria-hidden="true">⌄</span>
+                        </summary>
+                        <ol class="lesson-list">
+                            <li class="lesson-subsection">
+                                <h3 class="lesson-subsection-title">Prepare and publish</h3>
+                                <ol class="lesson-subsection-list">
+                                    <li class="lesson-item"><span class="lesson-number">DEP01</span><div><h3>Prepare for release</h3><p>Check navigation, links, keyboard access, responsive layouts, and page metadata before launch. Confirm that required assets are included and that the production build does not depend on local development files.</p></div><span class="lesson-level">FOUNDATION</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">DEP02</span><div><h3>Hosting and builds</h3><p>Static hosting serves prepared files, while a server-hosted application also runs code for requests or data. Learn whether your project needs a build step, where its output goes, and how to configure the host to serve it.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">DEP03</span><div><h3>Domains and HTTPS</h3><p>A domain name is connected to a hosting service through DNS records, which can take time to update. HTTPS certificates let browsers verify the site connection; check that the host renews certificates and redirects visitors securely.</p></div><span class="lesson-level">CORE</span></li>
+                                    <li class="lesson-item"><span class="lesson-number">DEP04</span><div><h3>Check and maintain the live site</h3><p>Test the deployed URL on desktop and mobile, verify key actions, and review error reports after updates. Keep source code and important data backed up, and plan how to roll back a release that causes problems.</p></div><span class="lesson-level">CORE</span></li>
+                                </ol>
+                            </li>
+                        </ol>
+                        <div class="module-code-example">
+                            <h3 class="lesson-subsection-title">Example: prepare a page for publishing</h3>
+                            <pre class="lesson-code-block" data-language="html"><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+    &lt;title&gt;My published site&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;main&gt;
+        &lt;h1&gt;My published site&lt;/h1&gt;
+        &lt;p&gt;Ready to share with the world.&lt;/p&gt;
+    &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                        <p class="module-project"><strong>Try it:</strong> Publish a small static site and test it at a phone-sized viewport. <strong>Guide:</strong> <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Deploy_your_website" target="_blank" rel="noopener noreferrer">MDN: deploy your website ↗</a></p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="curriculum-references container" id="references" aria-labelledby="references-title">
+            <span class="section-label">KEEP LEARNING</span>
+            <h2 id="references-title">Trusted references</h2>
+            <p>Use these trusted guides when you want to learn more.</p>
+            <ul>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content" target="_blank" rel="noopener">MDN: Structuring content with HTML</a></li>
+                <li><a href="https://html.spec.whatwg.org/multipage/" target="_blank" rel="noopener">WHATWG: HTML Living Standard</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form" target="_blank" rel="noopener">MDN: Your first form</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images" target="_blank" rel="noopener">MDN: HTML images</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics" target="_blank" rel="noopener">MDN: HTML table basics</a></li>
+                <li><a href="https://www.w3.org/WAI/tutorials/forms/" target="_blank" rel="noopener">W3C WAI: Forms tutorial</a></li>
+                <li><a href="https://www.w3.org/WAI/tutorials/forms/labels/" target="_blank" rel="noopener">W3C WAI: Labeling controls</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener">MDN: CSS reference</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics" target="_blank" rel="noopener">MDN: CSS styling basics</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout" target="_blank" rel="noopener">MDN: Flexbox</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout" target="_blank" rel="noopener">MDN: Grid</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting" target="_blank" rel="noopener">MDN: JavaScript scripting fundamentals</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/API" target="_blank" rel="noopener">MDN: Web APIs</a></li>
+                <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">W3Schools: HTML tutorial</a></li>
+                <li><a href="https://www.w3schools.com/css/" target="_blank" rel="noopener">W3Schools: CSS tutorial</a></li>
+                <li><a href="https://www.w3schools.com/js/" target="_blank" rel="noopener">W3Schools: JavaScript tutorial</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container curriculum-footer">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Tutocode<span class="logo-dot">.</span>
+            </a>
+            <p>© <span id="year"></span> Tutocode</p>
+            <a href="#html">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="../js/google-test-ads.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/lesson-explanations.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

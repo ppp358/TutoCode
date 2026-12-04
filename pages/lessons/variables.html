@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Learn how JavaScript variables store and update values.">
+    <meta property="og:title" content="JavaScript Variables | Tutocode">
+    <meta property="og:description" content="Learn how JavaScript variables store and update values.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>JavaScript Variables | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation">
+        <a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a>
+        <a class="back-link" href="../tutorials.html#module-6">← Back to HTML lessons</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button>
+    </nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">JAVASCRIPT FOUNDATIONS · LESSON 35</p>
+        <h1 id="lesson-title">JavaScript variables</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Variables give values names so JavaScript code can read and update them. Use <code>const</code> for values that will not be reassigned and <code>let</code> for values that may change.</p>
+            <h2>Declare and update variables</h2>
+            <pre class="lesson-code-block" data-language="javascript"><code>const courseName = "HTML Foundations";
+let score = 0;
+
+score = score + 10;
+console.log(courseName, score);</code></pre>
+            <h2>Choose clear names</h2>
+            <p>Prefer descriptive lower camel-case names such as <code>remainingSteps</code> instead of <code>x</code>. Reassignment of a <code>const</code> binding is not allowed, but an object or array stored in a constant can still be mutated.</p>
+            <pre class="lesson-code-block" data-language="javascript"><code>const remainingSteps = 3;
+let completedSteps = 0;
+completedSteps = completedSteps + 1;</code></pre>
+        </article>
+    </main>
+    <script src="../../js/google-test-ads.js"></script>
+    <script src="../../js/lesson-explanations.js"></script>
+    <script src="../../js/theme.js"></script>
+</body>
+</html>

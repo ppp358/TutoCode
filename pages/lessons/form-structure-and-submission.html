@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Learn HTML form structure, actions, and submission methods.">
+    <meta property="og:title" content="Form Structure and Submission | Tutocode">
+    <meta property="og:description" content="Learn HTML form structure, actions, and submission methods.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Form Structure and Submission | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-4">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">FORMS THAT WORK · LESSON 19</p><h1 id="lesson-title">Form structure and submission</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>A <code>&lt;form&gt;</code> groups controls and describes where and how their values are submitted.</p>
+            <pre class="lesson-code-block"><code>&lt;form action="/subscribe" method="post"&gt;
+    &lt;label for="email"&gt;Email address&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+    &lt;button type="submit"&gt;Subscribe&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+            <h2>Submission settings</h2>
+            <ul><li><code>action</code> names the server endpoint or page that receives the form.</li><li><code>method="get"</code> adds values to the URL; <code>method="post"</code> sends them in the request body.</li><li><code>name</code> gives submitted controls a key.</li></ul>
+            <p>HTML submission markup does not replace server-side security or validation. Never trust submitted values.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="form-structure-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Use HTML images and write useful alternative text.">
+    <meta property="og:title" content="Images and Alternative Text | Tutocode">
+    <meta property="og:description" content="Use HTML images and write useful alternative text.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Images and Alternative Text | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-3">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">IMAGES, MEDIA, AND DATA · LESSON 13</p><h1 id="lesson-title">Images and alternative text</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>The <code>&lt;img&gt;</code> element is a void element. It needs a source and should normally include alternative text.</p>
+            <pre class="lesson-code-block"><code>&lt;img src="mountain.jpg"
+     alt="A hiker standing above a green mountain valley"
+     width="800"
+     height="600"&gt;</code></pre>
+            <h2>Write useful alt text</h2>
+            <ul><li>Describe the purpose or key information for useful images.</li><li>For decorative images, use <code>alt=""</code> so assistive technology can ignore them.</li><li>Do not begin every description with “image of.”</li></ul>
+            <p>Width and height reserve space for an image and reduce layout movement while it loads. They describe intrinsic dimensions but should not replace responsive CSS sizing.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="images-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>

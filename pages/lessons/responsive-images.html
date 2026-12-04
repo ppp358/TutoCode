@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Serve appropriately sized responsive images with picture and srcset.">
+    <meta property="og:title" content="Responsive Images | Tutocode">
+    <meta property="og:description" content="Serve appropriately sized responsive images with picture and srcset.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Responsive Images | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-3">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">IMAGES, MEDIA, AND DATA · LESSON 15</p><h1 id="lesson-title">Responsive images</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Responsive images give browsers alternatives suited to different sizes or capabilities.</p>
+            <h2>Use srcset for resolution or width</h2>
+            <pre class="lesson-code-block"><code>&lt;img src="photo-800.jpg"
+     srcset="photo-400.jpg 400w,
+             photo-800.jpg 800w,
+             photo-1200.jpg 1200w"
+     sizes="(max-width: 600px) 100vw, 800px"
+     alt="A lakeside cabin"&gt;</code></pre>
+            <h2>Use picture for art direction</h2>
+            <pre class="lesson-code-block"><code>&lt;picture&gt;
+    &lt;source media="(max-width: 600px)" srcset="portrait.jpg"&gt;
+    &lt;img src="landscape.jpg" alt="A cabin near a lake"&gt;
+&lt;/picture&gt;</code></pre>
+            <p>The browser chooses the best source and downloads only the chosen image. Always include a normal <code>&lt;img&gt;</code> fallback.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="responsive-images-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>

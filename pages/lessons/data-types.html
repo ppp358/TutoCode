@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Learn JavaScript data types with beginner-friendly examples.">
+    <meta property="og:title" content="JavaScript Data Types | Tutocode">
+    <meta property="og:description" content="Learn JavaScript data types with beginner-friendly examples.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>JavaScript Data Types | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation">
+        <a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a>
+        <a class="back-link" href="../tutorials.html#module-6">← Back to HTML lessons</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button>
+    </nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">JAVASCRIPT FOUNDATIONS · LESSON 34</p>
+        <h1 id="lesson-title">JavaScript data types</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>JavaScript values belong to data types that describe whether a value is text, a number, true or false, a collection, or something else.</p>
+            <h2>Common data types</h2>
+            <ul>
+                <li><strong>String:</strong> text, such as <code>"Maya"</code>.</li>
+                <li><strong>Number:</strong> an integer or decimal.</li>
+                <li><strong>Boolean:</strong> <code>true</code> or <code>false</code>.</li>
+                <li><strong>Array:</strong> an ordered collection of values.</li>
+                <li><strong>Object:</strong> named properties.</li>
+            </ul>
+            <pre class="lesson-code-block" data-language="javascript"><code>const name = "Maya";
+const lessons = 36;
+const isPublished = true;
+const topics = ["HTML", "CSS"];
+const student = { name: name, age: 20 };</code></pre>
+            <h2>Check a type</h2>
+            <p>Use <code>typeof</code> to inspect a primitive value. Arrays and objects need additional checks because both report <code>"object"</code>.</p>
+            <pre class="lesson-code-block" data-language="javascript"><code>console.log(typeof "Maya"); // "string"
+console.log(typeof 36); // "number"
+console.log(typeof true); // "boolean"</code></pre>
+        </article>
+    </main>
+    <script src="../../js/google-test-ads.js"></script>
+    <script src="../../js/lesson-explanations.js"></script>
+    <script src="../../js/theme.js"></script>
+</body>
+</html>

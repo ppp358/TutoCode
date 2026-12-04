@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Use HTML loading and resource hints to improve perceived page performance.">
+    <meta property="og:title" content="Loading and Performance Hints | Tutocode">
+    <meta property="og:description" content="Use HTML loading and resource hints to improve perceived page performance.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Loading and Performance Hints | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-5">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">MODERN AND ADVANCED HTML · LESSON 30</p><h1 id="lesson-title">Loading and performance hints</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Loading hints tell the browser when and how to request resources.</p>
+            <pre class="lesson-code-block"><code>&lt;img src="photo.jpg" loading="lazy" decoding="async"
+     width="800" height="600" alt="A mountain view"&gt;
+
+&lt;script src="app.js" defer&gt;&lt;/script&gt;
+&lt;link rel="preload" href="main.css" as="style"&gt;</code></pre>
+            <h2>Choose timing deliberately</h2>
+            <ul><li><code>loading="lazy"</code> defers offscreen images and frames.</li><li><code>loading="eager"</code> loads important media early.</li><li><code>defer</code> runs a script after the document is parsed.</li><li><code>preload</code> can prioritize a resource the page will need soon.</li></ul>
+            <p>Measure real page behavior. Avoid preloading too much and keep critical content lightweight.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="performance-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>

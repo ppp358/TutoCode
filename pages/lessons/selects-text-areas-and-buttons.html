@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+    <meta name="description" content="Use HTML select menus, text areas, and clearly named buttons.">
+    <meta property="og:title" content="Selects, Text Areas, and Buttons | Tutocode">
+    <meta property="og:description" content="Use HTML select menus, text areas, and clearly named buttons.">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <title>Selects, Text Areas, and Buttons | Tutocode</title>
+    <script>try { if (localStorage.getItem("codeflow-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (error) { console.warn("Unable to load the saved theme preference.", error); }</script>
+    
+<link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/responsive.css"><link rel="stylesheet" href="../../css/lesson.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header"><nav class="navbar container" aria-label="Main navigation"><a href="../../index.html" class="logo"><span class="logo-icon">&lt;/&gt;</span> Tutocode<span class="logo-dot">.</span></a><a class="back-link" href="../tutorials.html#module-4">← Back to HTML lessons</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☼</span><span class="theme-toggle-label">Light mode</span></button></nav></header>
+    <main id="main-content" class="container curriculum-hero lesson-detail-page">
+        <p class="curriculum-eyebrow">FORMS THAT WORK · LESSON 22</p><h1 id="lesson-title">Selects, text areas, and buttons</h1>
+        <article class="lesson-detail-content" aria-labelledby="lesson-title">
+            <p>Use a select menu for a compact set of choices and a text area for longer free-form answers.</p>
+            <pre class="lesson-code-block"><code>&lt;label for="topic"&gt;Topic&lt;/label&gt;
+&lt;select id="topic" name="topic"&gt;
+    &lt;option value="html"&gt;HTML&lt;/option&gt;
+    &lt;option value="css"&gt;CSS&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;label for="message"&gt;Message&lt;/label&gt;
+&lt;textarea id="message" name="message" rows="5"&gt;&lt;/textarea&gt;
+
+&lt;button type="submit"&gt;Send message&lt;/button&gt;
+&lt;button type="reset"&gt;Clear&lt;/button&gt;</code></pre>
+            <h2>Label button actions</h2>
+            <p><code>submit</code> sends the form, <code>reset</code> restores initial values, and <code>button</code> performs custom behavior through JavaScript. Prefer a concise button label that names the action.</p>
+        </article>
+        <aside class="google-test-ad" aria-label="Advertisement"><span class="google-test-ad-label">Advertisement</span><div class="google-test-ad-slot" id="form-controls-test-ad" data-google-test-ad></div></aside>
+    </main>
+    <script src="../../js/google-test-ads.js"></script><script src="../../js/lesson-explanations.js"></script><script src="../../js/theme.js"></script>
+</body>
+</html>
